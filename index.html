@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="tl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gumawa ng Zack D Style 3D Shorts nang LIBRE Gamit ang Gemini (with Free Skill) | Klikturo</title><link rel="icon" type="image/svg+xml" href="assets/klikturo-icon.svg"><meta name="description" content="Free Gemini Skill at 8 steps sa Taglish."><meta property="og:type" content="article"><meta property="og:site_name" content="Klikturo"><meta property="og:title" content="Gumawa ng Zack D Style 3D Shorts nang LIBRE Gamit ang Gemini (with Free Skill)"><meta property="og:description" content="Free Gemini Skill at 8 steps sa Taglish."><style>/* Archivo, Manrope, Fragment Mono: SIL Open Font License, see assets/fonts */
+@font-face{font-family:"Archivo Malapad";src:url(assets/fonts/archivo-malapad.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:Manrope;src:url(assets/fonts/manrope.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Fragment Mono";src:url(assets/fonts/fragment-mono-400.ttf) format("truetype");font-weight:400;font-display:swap}
+
+:root{color-scheme:dark;--itim:#0b0a09;--kahon:#17161a;--guhit:#2a2825;--puti:#f5f0e6;--basa:#c8c0b2;--hina:#938d84;--ginto:#f7c548;--tapos:#38a0ff;--babala:#ff9f5a;--pula:#f00;--taas:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--taas) + 24px);background:var(--itim)}
+body{margin:0;color:var(--basa);font:400 18px/1.65 var(--fteksto);-webkit-font-smoothing:antialiased;background:radial-gradient(900px 620px at 8% -60px,#3a2d0a 0,#1b1609 45%,transparent 75%) no-repeat,radial-gradient(800px 700px at 100% 760px,#1d180b,transparent 70%) no-repeat,var(--itim)}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+h1,h2,h3{font-family:var(--fpamagat);font-weight:600;color:var(--puti);text-wrap:balance}
+h1{font-size:clamp(31px,3.3vw,42px);line-height:1.07;letter-spacing:-.045em}
+h2{font-size:25px;line-height:1.15;letter-spacing:-.035em}h3{font-size:21px;line-height:1.2;letter-spacing:-.03em}
+img{display:block;max-width:100%}b{color:var(--puti)}
+a{color:var(--ginto);text-decoration-color:#8a6f2c;text-underline-offset:5px;text-decoration-thickness:1px}a:hover{text-decoration-color:var(--ginto)}
+:focus-visible{outline:2px solid var(--ginto);outline-offset:4px}
+.mono,.etiketa{font-family:var(--fmono);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--hina)}
+.etiketa{font-family:var(--fpamagat);font-weight:600;font-size:13px;letter-spacing:.2em;line-height:1.3}
+.loob{max-width:1184px;margin:0 auto;padding:0 32px}
+.taas{position:sticky;top:0;z-index:5;background:#0b0a09e0;border-bottom:1px solid var(--guhit);backdrop-filter:blur(10px)}
+.taas .loob{display:flex;align-items:center;justify-content:space-between;height:71px;gap:20px;max-width:1232px}
+.taas a{color:var(--puti);text-decoration:none;font:600 19px/1.2 var(--fpamagat);letter-spacing:-.03em}
+.guhitan{position:absolute;left:0;right:0;bottom:-2px;height:3px}.guhitan i{display:block;height:100%;width:0;background:var(--tapos);transition:width .5s ease-out}
+.hati{display:grid;grid-template-columns:minmax(0,704px) 336px;justify-content:space-between;padding-top:56px;padding-bottom:104px}
+.gilid{position:sticky;top:calc(var(--taas) + 40px);align-self:start;display:grid;gap:22px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:24px}.meta b{font-weight:400}.meta i{width:34px;height:1px;background:#4a453d}
+.linya{border-top:1px solid var(--guhit);margin-top:40px;padding-top:40px}
+.etiketa+*{margin-top:20px}
+.lista{list-style:none;display:grid;gap:14px}.lista li{position:relative;padding-left:20px}.lista li::before,.hakbang ul li::before{content:"";position:absolute;left:1px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--ginto)}
+.code{position:relative;background:var(--kahon);border:1px solid #36343a;border-radius:16px;overflow:hidden}.code+.etiketa{margin-top:44px}
+pre{margin:0;font:400 15px/1.65 var(--fmono);white-space:pre-wrap;overflow-wrap:anywhere;padding:52px 20px 20px;color:var(--puti)}
+#prompt{max-height:330px;overflow:auto}#prompt.buo{max-height:none}
+button,.pindot{font:400 14px/1.2 var(--fmono);letter-spacing:.04em;border:1px solid #57534b;border-radius:99px;background:var(--itim);color:var(--puti);padding:12px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.pindot:hover{border-color:var(--puti)}
+.susunod,.susunod:hover{background:var(--ginto);border-color:var(--ginto);color:#15110a}.susunod:hover{background:#ffd874}
+button.ok,button.ok:hover{background:var(--itim);border-color:var(--tapos);color:var(--tapos)}
+.code>button:first-child{position:absolute;right:12px;top:10px;z-index:1;min-height:36px;padding:8px 14px}
+#buksan{width:100%;border:0;border-top:1px solid #36343a;border-radius:0;background:none;color:var(--hina)}#buksan:hover{color:var(--puti)}
+.hilera{display:flex;flex-wrap:wrap;gap:10px}
+.teksto{display:grid;gap:22px}
+.hakbang{display:grid;gap:22px;margin-top:56px}.hakbang .ulo{display:flex;gap:.4em;outline:0}.hakbang .ulo h3{flex:1}.bilog{font:600 21px/1.2 var(--fpamagat);color:var(--puti)}.ayos-na .bilog{color:var(--tapos)}
+.laman{display:grid;gap:22px}.laman ol{padding-left:1.3em;display:grid;gap:10px}.laman li::marker{color:var(--ginto)}
+.tama b{color:var(--tapos)}.babala b{color:var(--babala)}
+.link{border:0;background:none;padding:0;min-height:32px;justify-self:start;color:var(--ginto);font:400 16px/1.4 var(--fteksto);letter-spacing:0;border-radius:0;text-decoration:underline;text-decoration-color:#8a6f2c;text-underline-offset:5px;text-decoration-thickness:1px}
+.tatlo{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tatlo img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px}.tatlo.mukha img{aspect-ratio:3/4;object-position:50% 20%}
+.tatlo figcaption,.reel figcaption{font-size:16px;margin-top:10px;color:var(--hina)}.reel video{width:min(100%,340px);aspect-ratio:9/16;background:#000;border-radius:12px}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:600;color:var(--puti);padding:0;margin-bottom:10px}
+.pili{display:grid;gap:26px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label,.itsura label{position:relative;cursor:pointer;display:block}.pili input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;border:1px solid #3d3a35;border-radius:8px;padding:9px 13px;font-size:15px;line-height:1.4}
+.chips label:hover span{border-color:var(--hina)}.chips input:checked+span{background:var(--puti);border-color:var(--puti);color:#15110a}
+.pili input:focus-visible+*{outline:2px solid var(--ginto);outline-offset:3px}
+.itsura{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.itsura div{border:2px solid transparent;border-radius:12px;overflow:hidden;background:var(--kahon)}
+.itsura img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;opacity:.55}.itsura b{display:block;padding:12px 16px;color:var(--hina)}
+.itsura input:checked+div{border-color:var(--puti)}.itsura input:checked+div img{opacity:1}.itsura input:checked+div b{color:var(--puti)}.g3{margin-top:12px}
+.sagot{position:sticky;bottom:0;background:var(--itim);border-top:1px solid var(--guhit);padding:14px 0;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.sagot output{flex:1 1 260px;font-size:16px;color:var(--puti)}
+.tv{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--kahon);box-shadow:0 0 44px #f7c5481f}
+.tv>img{width:100%;height:100%;object-fit:cover}.tv::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#000c);pointer-events:none}.tv iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+.yt{display:flex;align-items:center;justify-content:center;background:var(--pula);border-radius:10px;width:64px;height:45px;flex:none}.yt svg{width:15px;fill:#fff}
+.tv .yt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1}.tv p{position:absolute;left:16px;right:16px;bottom:12px;z-index:1;display:flex;align-items:center;gap:14px;color:#fff;font:600 12px/1.3 var(--fpamagat);letter-spacing:.12em;text-transform:uppercase}.tv p i{flex:1;height:1px;background:#fff8}
+.gilid .etiketa{margin-top:16px}
+.sundan{background:var(--kahon);border:1px solid #36343a;padding:24px;display:grid;gap:14px}.sundan .sino{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-bottom:6px}.sundan .sino b{margin-left:auto;font-size:15px;line-height:1.3;text-align:right}.sundan .sino img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 22%}
+.sundan h2{font-size:24px}.sundan p{font-size:16px;line-height:1.55}
+.sub{display:flex;align-items:center;justify-content:center;min-height:50px;background:var(--pula);color:#fff;font:600 14px/1.2 var(--fpamagat);letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+#natapos{margin-top:64px;border-top:1px solid var(--guhit);padding-top:48px;display:grid;gap:20px;outline:0}#natapos[hidden]{display:none}#natapos h2{font-size:36px;color:var(--tapos)}
+.ayos{margin-top:72px}table{border-collapse:collapse;width:100%}td{border-bottom:1px solid var(--guhit);padding:13px 18px 13px 0;vertical-align:top}td:first-child{font:400 15px/1.6 var(--fmono);color:var(--puti);width:46%}
+.dulo{background:#fff;color:#4a463f}.dulo .loob{padding-top:88px;padding-bottom:88px;display:grid;gap:22px;justify-items:start}.dulo h2{color:#0b0a09;font-size:clamp(32px,4.6vw,56px);line-height:1.05;letter-spacing:-.05em;max-width:15em}.dulo p{max-width:56ch}.dulo .pindot{background:#0b0a09;color:#fff;border-radius:0;font:600 14px/1.2 var(--fpamagat);letter-spacing:.1em;text-transform:uppercase;padding:18px 26px}
+.paa{color:var(--hina);font-size:15px}.paa .loob{padding-top:40px;padding-bottom:56px;display:grid;gap:8px}
+.ulo-home{padding-top:96px;padding-bottom:72px;display:grid;gap:24px}.ulo-home h1{font-size:clamp(38px,5.6vw,70px);line-height:1.02;max-width:13em}.ulo-home p{font-size:20px;max-width:46ch}
+.hanay{display:grid;grid-template-columns:34px 130px minmax(0,1fr) auto;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--guhit);border-bottom:1px solid var(--guhit);text-decoration:none;color:inherit}
+.hanay .larawan{position:relative}.hanay img{width:130px;aspect-ratio:2/3;object-fit:cover;object-position:50% 30%}.hanay .yt{position:absolute;left:8px;top:8px;width:34px;height:24px;border-radius:6px}.hanay .yt svg{width:9px}
+.hanay>div:not(.larawan){display:grid;gap:14px}.hanay h2{font-size:clamp(23px,2.4vw,30px)}.hanay .mga-tag{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}.mga-tag span{border:1px solid #3d3a35;padding:3px 9px;letter-spacing:.04em;text-transform:none;font-size:13px}.hanay .basahin{color:var(--ginto);font:600 14px/1 var(--fpamagat);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}.hanay:hover h2{color:var(--ginto)}.mga{padding-bottom:120px}
+@media(max-width:1023px){.hati{grid-template-columns:minmax(0,1fr);gap:40px;max-width:768px;padding-top:40px;padding-bottom:72px}.gilid{position:static;display:contents}.hati>div{display:contents}.hati>div>*{order:3}.hati .pambungad{order:1}.gilid .tv{order:2}.gilid .etiketa{order:4;margin:0 0 -18px}.gilid .sundan{order:5}.hati{display:flex;flex-direction:column;gap:0}.gilid .tv{margin-top:32px}.gilid .etiketa{margin-top:64px}.gilid .sundan{margin-top:40px}}
+@media(max-width:640px){.loob{padding-left:24px;padding-right:24px}.taas .loob{gap:12px}.taas a{font-size:16px}.taas .mono{font-size:11px;letter-spacing:.04em}.meta{font-size:11px;letter-spacing:.08em;gap:6px 9px}.meta i{width:16px}.linya{margin-top:36px;padding-top:36px}.hilera button,.hilera .pindot,.sagot button{width:100%}.sagot{padding:10px 0}.sagot output{flex-basis:100%;font-size:15px}.dulo .loob{padding-top:56px;padding-bottom:56px}.ulo-home{padding-top:56px;padding-bottom:44px}.hanay{grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:start}.hanay>.mono{display:none}.hanay img{width:92px}.hanay .basahin{grid-column:2}.taas .loob>.mono.tagline{display:none}td{font-size:16px}td:first-child{font-size:14px}.mga{padding-bottom:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.guhitan i{transition:none}}
+.taas a,.taas .mono{white-space:nowrap}.reel figcaption{margin:0 0 12px}.gilid .etiketa+*{margin-top:0}
+
+body{line-height:1.6}h1{font-size:clamp(32px,3.1vw,40px);line-height:1.05}h2{font-size:24px;line-height:1.1}h3,.bilog{font-size:20px;line-height:1.15}.etiketa{font-size:12.5px;line-height:1.05}
+.etiketa+.code{margin-top:24px}.code+.etiketa{margin-top:48px}.lista,.laman ol{gap:16px}
+.teksto,.hakbang,.laman{gap:24px}.linya+.linya{margin-top:48px;padding-top:24px}.linya+.teksto:not(.linya){margin-top:56px!important}.ayos,#natapos{margin-top:56px}#natapos{padding-top:40px;gap:24px}#natapos h2{font-size:34px}.teksto .reel{margin-top:16px}
+.dulo .loob{gap:24px;padding-top:80px;padding-bottom:80px}pre{font-size:15.2px}
+@media(max-width:1023px){.gilid .tv{margin-top:40px}.gilid .etiketa{margin-top:56px}}
+@media(max-width:640px){.linya{margin-top:40px;padding-top:40px}.dulo .loob{padding-top:48px;padding-bottom:48px}}
+@media(min-width:1024px){.gilid{gap:28px}.gilid .etiketa{margin-top:26px}}.sundan{gap:16px}.sundan .sino{margin-bottom:8px}.sundan .sub{margin-top:8px}
+
+:root{--fpamagat:"Archivo Malapad",Manrope,system-ui,sans-serif;--fteksto:Manrope,"Helvetica Neue",Arial,sans-serif;--fmono:"Fragment Mono",ui-monospace,Consolas,monospace}
+p,.laman{line-height:1.7}.lista li,.laman li{line-height:1.6}
+.taas a{font-size:18.4px}.mono{font-size:11.52px;letter-spacing:.18em}.meta{font-size:9.92px;line-height:1.65}
+h1{font-size:39.68px}h2{font-size:24px;line-height:1.05}h3,.bilog{font-size:18.4px;line-height:1.05}.etiketa{font-size:12.48px;letter-spacing:.25em}.gilid .etiketa{font-size:11.52px;line-height:1.65}
+button,.pindot{font-size:12px;letter-spacing:.14em;text-transform:uppercase}.link{font-size:18px;letter-spacing:0;text-transform:none}
+.tv p{font-size:10.56px;letter-spacing:.25em}.sundan h2{font-size:25.6px;line-height:1.1}.sundan p{font-size:16px;line-height:1.63}.sundan .sino b{font-size:14px;line-height:1.43}.sub{font-size:12.48px;letter-spacing:.2em}
+td:first-child{font-size:16.2px;line-height:1.7}.dulo h2{font-size:57.6px;line-height:1.05;max-width:13em}.dulo p{line-height:1.65}.dulo .pindot{font-size:13.6px;letter-spacing:.2em}.paa p{font-size:14px;line-height:1.63}
+.ulo-home h1{font-size:70.4px;line-height:1.05}.ulo-home p{font-size:19.2px;line-height:1.6}.hanay h2{font-size:28.16px}.hanay .mga-tag,.mga-tag span{font-size:10.56px}.mga-tag span{letter-spacing:.08em}.hanay .basahin{font-size:12.48px;letter-spacing:.2em}
+@media(max-width:1023px){.dulo h2{font-size:44px}.ulo-home h1{font-size:54px}}
+@media(max-width:640px){h1{font-size:32px}.ulo-home h1{font-size:38.4px}.dulo h2{font-size:32px}.hanay h2{font-size:20px}.taas a{font-size:18.4px}.meta{font-size:9.92px;letter-spacing:.18em;gap:6px 9px}td:first-child{font-size:14px}}
+
+h1{letter-spacing:-.03em}h2,h3,.bilog{font-weight:500;letter-spacing:-.01em}b,legend,.itsura b,.sundan .sino b{font-weight:500}.etiketa{font-weight:600;letter-spacing:.25em}
+.taas a{letter-spacing:-.02em}.sundan h2,.hanay h2{font-weight:600;letter-spacing:-.02em}.dulo h2{font-weight:600;letter-spacing:-.03em}#natapos h2{font-weight:600;letter-spacing:-.02em}
+.meta{gap:6px 8px}@media(min-width:641px){.meta{gap:6px 14px}}@media(max-width:640px){.meta{letter-spacing:.12em}}
+body,p,.laman,.lista li{letter-spacing:-.008em}.link,.lista{letter-spacing:-.008em}
+
+.buklat{border-bottom:1px solid var(--guhit)}.buklat summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:60px;padding:14px 0;color:var(--puti);font-weight:500}.buklat summary::-webkit-details-marker{display:none}.buklat summary::after{content:"+";font:400 22px/1 var(--fmono);color:var(--ginto,#f7c548)}.buklat[open] summary::after{content:"−"}.buklat>div{display:grid;gap:18px;padding:2px 0 26px}.mga-tanong{border-top:1px solid var(--guhit)}
+.laman .buklat{border:1px solid #36343a;border-radius:12px;padding:0 20px}.laman .buklat pre{white-space:pre-wrap;margin:0;font:400 15px/1.65 var(--fmono);color:var(--puti)}
+.mga-mali{display:grid;gap:40px;margin-top:8px}.mga-mali>div{display:grid;gap:12px}.mga-mali b{color:var(--puti)}
+.padala{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:32px}.padala p{font-size:16px;max-width:34ch}.padala button{flex:none}.pinagkunan,.malapit{font-size:15px;line-height:1.7;opacity:.85}
+@media(max-width:640px){.padala{display:grid;gap:16px}.mga-mali{gap:34px}}
+.sundan h2{font-size:22px;white-space:nowrap}.sundan .sino b{font-size:13px;white-space:nowrap;letter-spacing:-.02em}.sundan .sino{gap:10px}
+.laman .buklat pre{padding:0;max-height:none;background:none;border:0}@media(max-width:640px){.taas a{font-size:14px;white-space:nowrap}.taas .mono{font-size:10px;letter-spacing:.02em;white-space:nowrap}.laman .buklat pre{font-size:14px}}
+
+main a:not(.pindot):not(.sub),.link{color:var(--puti);text-decoration-color:#a98530}main a:not(.pindot):not(.sub):hover,.link:hover{text-decoration-color:var(--ginto)}.pinagkunan{opacity:1;color:var(--hina)}main .pinagkunan a:not(.pindot){color:var(--basa)}
+.lista li::before,.hakbang ul li::before{background:var(--hina)}.laman li::marker,.buklat summary::after{color:var(--hina)}
+.sub{background:transparent;border:1px solid #a31515;color:var(--puti);transition:background .4s ease-out,border-color .4s ease-out}a.sub:hover{background:#d90000;border-color:#d90000}.tapos-lahat .sub{background:#d90000;border-color:#d90000;color:#fff}
+.mga-mali h3 i{font-style:normal;color:var(--babala)}.mga-mali .ok{color:var(--tapos)}
+.hakbang .babala{background:#24180f;border-radius:12px;padding:18px 20px}
+#natapos{border:0;border-radius:16px;padding:40px 36px;background:radial-gradient(120% 140% at 0 0,#122c47 0,#0d1c2c 45%,#0d1116 100%)}
+@media(max-width:640px){#natapos{padding:32px 22px}}@media(prefers-reduced-motion:reduce){.sub{transition:none}}
+
+.mga{padding-bottom:0}.tungkol{display:grid;grid-template-columns:1fr 2fr;gap:24px 56px;padding-top:88px;padding-bottom:112px}.tungkol>div{display:grid;gap:20px;max-width:62ch}.paa a{color:var(--basa)}
+@media(max-width:820px){.tungkol{grid-template-columns:1fr;padding-top:64px;padding-bottom:72px}}@media(max-width:640px){.dulo .pindot{letter-spacing:.12em;white-space:nowrap}}
+.nb{white-space:nowrap}
+
+.c-tuldok,.c-bilog{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:999;opacity:0;transition:opacity .18s;will-change:transform}
+.c-tuldok{width:8px;height:8px;background:var(--ginto)}.c-tuldok.itim{background:#15110a}.c-bilog{width:34px;height:34px;box-sizing:border-box;border:1.5px solid #f5f0e6;mix-blend-mode:difference}
+.may-cursor .c-tuldok{opacity:1}.may-cursor .c-bilog{opacity:.8}.may-cursor .c-bilog.sa-pindot{opacity:1}.c-tago .c-tuldok,.c-tago .c-bilog{opacity:0!important}
+.may-cursor:not(.c-tago),.may-cursor:not(.c-tago) *{cursor:none!important}.may-cursor.c-tago pre{cursor:text}
+@media print{.c-tuldok,.c-bilog{display:none}}
+
+.loob,.taas .loob{max-width:1536px}
+@media(min-width:641px){.loob{padding-left:40px;padding-right:40px}}
+@media(min-width:641px) and (max-width:1023px){.hati{max-width:912px}}
+@media(min-width:1024px){.loob,.taas .loob{padding-left:56px;padding-right:56px}.hati{grid-template-columns:minmax(0,1fr) 304px;gap:0 64px;justify-content:normal}.hati>div:first-child{max-width:832px;min-width:0}h1{font-size:clamp(32px,3.1vw,44.8px)}.ulo-home h1{font-size:clamp(54px,5.5vw,84px)}}
+@media(min-width:1280px){.loob{padding-left:80px;padding-right:80px}.hati{grid-template-columns:minmax(0,1fr) 336px;gap:0 80px}}
+.sundan .sino img{flex:none}@media(min-width:1024px) and (max-width:1279px){.sundan .sino .yt{width:50px;height:36px}.sundan .sino{gap:8px}}
+
+.iba{display:grid;gap:8px;margin-top:14px;max-width:520px}.iba[hidden]{display:none}.iba>span{font-size:15px;color:var(--basa)}.pili .iba input{position:static;opacity:1;width:100%;height:auto;box-sizing:border-box;font:400 16px/1.4 var(--fteksto);color:var(--puti);background:var(--kahon);border:1px solid #57534b;border-radius:8px;padding:12px 14px;min-height:48px}.pili .iba input::placeholder{color:var(--hina);opacity:1}.pili .iba input:focus{outline:2px solid var(--ginto);outline-offset:2px}.pili .iba input[type=number]{max-width:140px}.iba small{font-size:14px;color:var(--hina)}.iba small:empty{display:none}.iba.kulang small{color:var(--babala)}.pili .iba.kulang input{border-color:var(--babala)}
+#sagot{overflow-wrap:anywhere}
+.pili .iba input+small{outline:0}
+
+.makukuha{background:var(--kahon);border-radius:12px;padding:22px 24px;display:grid;gap:14px}.makukuha ol{gap:10px;margin:0}
+.sagot>div{flex:1 1 260px;display:grid;gap:4px}#sagot-label{font-size:14px;line-height:1.45;color:var(--hina)}
+@media(max-width:640px){.makukuha{padding:20px}.sagot>div{flex-basis:100%}#sagot-label{font-size:13px}}
+
+.taas .tatak{display:inline-flex;align-items:center;gap:11px}.tatak img{width:30px;height:30px;flex:none}.sundan .sino img{border-radius:0}@media(max-width:640px){.taas .tatak{gap:9px}.tatak img{width:26px;height:26px}}
+
+
+code{font:400 .86em/1.4 var(--fmono);color:var(--puti);background:var(--kahon);border:1px solid #36343a;border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}
+.kuha{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--kahon);border:1px solid #36343a;border-radius:16px;padding:24px}.kuha>div{display:grid;gap:4px}.kuha p{max-width:46ch}.kuha .pindot{flex:none}.kuha+.etiketa{margin-top:48px}
+.hindi{margin-top:24px}.maliit{font-size:15px;line-height:1.65;color:var(--hina)}.maliit b{color:var(--basa)}
+pre.screen{background:#000;border:1px solid #36343a;border-radius:12px;padding:18px 20px;font-size:14px}pre.mababa{max-height:260px;overflow:auto}
+.kulang-pa{border:1px dashed #8a5a35;border-radius:12px;padding:14px 18px;font-size:15px;line-height:1.5;color:var(--babala)}
+.pili .maliit{margin-top:12px}.iba label{font-weight:500;color:var(--puti)}#kahon-topic{margin:0;max-width:none}
+.sagot output{overflow-wrap:anywhere}body:not([data-wika=dalawa]) .may-en{display:none}
+.sheet img{width:100%;height:auto;border-radius:12px;border:1px solid #36343a}
+.dalawa{display:grid;grid-template-columns:1fr 1fr;gap:16px}.dalawa>div{background:var(--kahon);border-radius:12px;padding:20px 22px}.dalawa h4{margin:0 0 12px;color:var(--puti);font:500 16px/1.3 var(--fteksto)}.dalawa ul{list-style:none;display:grid;gap:8px;font-size:16px}.dalawa li{position:relative;padding-left:18px}
+.laman table td:first-child{width:38%}.laman table td:first-child{font-size:14px}
+@media(max-width:640px){.kuha{display:grid;padding:20px}.kuha .pindot{width:100%}.niches{grid-template-columns:1fr}}
+code{white-space:nowrap}code.mahaba{white-space:normal}
+#tools h3{margin:40px 0 6px;font:500 19px/1.35 var(--fteksto);color:var(--puti)}
+.mga-tool{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid #36343a}.mga-tool li{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding:16px 0;margin:0;border-bottom:1px solid #36343a}.mga-tool li::before{display:none}.mga-tool p{margin:0;font-size:16px;line-height:1.55}.mga-tool p+p{margin-top:2px}
+.tanda{flex:none;font:400 12px/1.5 var(--fmono);border:1px solid #57534b;border-radius:6px;padding:3px 9px;color:var(--basa)}.tanda.oo{color:#38a0ff;border-color:#24588c}.tanda.bawal{color:var(--babala);border-color:#8a5a35}
+@media(max-width:640px){.mga-tool li{display:grid;gap:10px;justify-items:start}}
+.pangkat{margin-top:20px}#tools .pangkat h3{margin:0}.pangkat .maliit{margin:4px 0 0}.pangkat .mga-tool{margin-top:14px}
+.niches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}.grupo{display:grid;gap:8px;align-content:start}.grupo>p{margin:0;font:500 15px/1.4 var(--fteksto);color:var(--kulay)}
+.grupo button{display:grid;grid-template-columns:1fr auto;gap:2px 10px;justify-items:start;text-align:left;border-radius:10px;border:1px solid #3d3a35;background:color-mix(in srgb,var(--kulay) 7%,var(--itim));padding:12px 14px;font:400 15px/1.4 var(--fteksto);letter-spacing:0;text-transform:none;color:var(--basa)}.grupo button b{font-size:16px;font-weight:500;color:var(--puti)}.grupo button span{grid-column:1/-1}.grupo button i{font:400 11px/1.5 var(--fmono);border:1px solid #57534b;border-radius:5px;padding:0 6px}
+.grupo button:hover{border-color:var(--kulay)}.grupo button[aria-pressed=true]{border-color:var(--kulay);box-shadow:inset 0 0 0 1px var(--kulay);background:color-mix(in srgb,var(--kulay) 20%,var(--itim))}
+.pili #kahon-topic{margin-top:24px}#kahon-topic.pinili input{border-color:var(--puti);box-shadow:inset 0 0 0 1px var(--puti)}
+@media(max-width:640px){.niches{grid-template-columns:1fr}}
+.mga-wika{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mga-wika label{position:relative;display:grid;cursor:pointer}.mga-wika label>span{display:grid;gap:10px;align-content:start;border:1px solid #3d3a35;border-radius:10px;padding:14px;font-size:15px;line-height:1.4;color:var(--basa)}.mga-wika b{font-size:16px;font-weight:500;color:var(--puti)}.mga-wika em{font-style:normal;display:grid}.mga-wika em i{font:400 12px/1.5 var(--fmono);color:var(--hina)}.mga-wika small{font-size:14px;line-height:1.45;color:var(--hina)}
+.mga-wika label:hover span{border-color:var(--hina)}.mga-wika input:checked+span{border-color:var(--puti);box-shadow:inset 0 0 0 1px var(--puti);background:var(--kahon)}.mga-wika input:checked+span small,.mga-wika input:checked+span em i{color:var(--basa)}.mga-wika input:focus-visible+span{outline:2px solid var(--puti);outline-offset:3px}
+#saan td{overflow-wrap:anywhere}#saan td:first-child{font-family:var(--fteksto);font-size:16px;color:var(--puti)}#saan td:last-child{font:400 14px/1.8 var(--fmono)}
+@media(max-width:640px){.mga-wika{grid-template-columns:1fr}}
+@media(max-width:640px){#saan td:first-child{width:46%}#saan td:last-child{font-size:13px}}
+.pili legend.seksyon{display:block;width:100%;padding:0;margin:0 0 20px;font:500 25px/1.15 var(--fpamagat);letter-spacing:-.01em;color:var(--puti)}.seksyon small{display:block;margin-top:8px;font:400 17px/1.5 var(--fteksto);letter-spacing:0;color:var(--basa)}
+#pili{gap:56px}#pili .sagot{margin-top:-24px}
+@media(max-width:640px){.pili legend.seksyon{font-size:22px}.hakbang .ulo h3,.hakbang .bilog{font-size:25px}#pili{gap:44px}}
+.hakbang .ulo h3,.hakbang .bilog{font-size:30px;line-height:1.15}
+@media(max-width:640px){.hakbang .ulo h3,.hakbang .bilog{font-size:25px}}
+
+.bahagi,.pili legend.seksyon{margin:0;font:500 24px/1.2 var(--fpamagat);letter-spacing:-.01em;color:var(--puti)}.pili legend.seksyon{margin-bottom:20px}
+.laman>.bahagi:not(:first-child){margin-top:32px}.laman>.bahagi+*{margin-top:-4px}.bahagi+.kuha,.bahagi+.lista{margin-top:20px}.linya .kuha+.bahagi,.linya p+.bahagi{margin-top:56px}.teksto.linya>.bahagi+*{margin-top:0}
+.hakbang{margin-top:72px;padding-top:56px;border-top:1px solid #36343a}.teksto+.hakbang{margin-top:40px}
+#tools .pangkat{margin-top:32px}#tools .pangkat h3{font:500 24px/1.2 var(--fpamagat);letter-spacing:-.01em}
+.ayos{margin-top:72px;padding-top:56px;border-top:1px solid #36343a}.ayos>h2{font-size:30px}
+@media(max-width:640px){.bahagi,.pili legend.seksyon,#tools .pangkat h3{font-size:21px}.ayos>h2{font-size:25px}.hakbang,.ayos{margin-top:56px;padding-top:44px}}
+.hakbang .laman{margin-top:8px}
+
+.hakbang,.laman,.teksto{gap:16px}.lista,.laman ol{gap:8px}p,.laman{line-height:1.6}.lista li,.laman li{line-height:1.55}
+.hakbang,.ayos{margin-top:40px;padding-top:36px}.teksto+.hakbang{margin-top:24px}.hakbang .laman{margin-top:4px}
+.laman>.bahagi:not(:first-child){margin-top:16px}.laman>.bahagi+*{margin-top:-4px}
+.linya,.linya+.linya{margin-top:32px;padding-top:32px}.linya .kuha+.bahagi,.linya p+.bahagi{margin-top:32px}.bahagi+.kuha,.bahagi+.lista{margin-top:14px}.linya+.teksto:not(.linya){margin-top:40px!important}.teksto .reel{margin-top:0}
+#pili{gap:32px}#pili .sagot{margin-top:-12px}.pili legend.seksyon{margin-bottom:14px}.seksyon small{margin-top:4px}.niches{gap:16px 20px}.pili #kahon-topic{margin-top:16px}.hindi{margin-top:16px}
+#tools .pangkat{margin-top:16px}.pangkat .mga-tool{margin-top:10px}.mga-tool li{padding:12px 0}td{padding-top:9px;padding-bottom:9px}
+@media(max-width:640px){.hakbang,.ayos{margin-top:36px;padding-top:32px}#pili{gap:28px}.mga-tool li{gap:8px}}
+.sunod{margin:0;padding-left:1.3em;display:grid;gap:8px;line-height:1.55}.sunod li::marker{color:var(--hina)}
+.mga-haba{grid-template-columns:repeat(4,minmax(0,1fr))}.mga-haba span{gap:4px}.pili .babala{margin-top:14px}.babala[hidden]{display:none!important}@media(max-width:640px){.mga-haba{grid-template-columns:1fr 1fr}}
+.mga-saan{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:640px){.mga-saan{grid-template-columns:1fr}}
+
+.sagot.resulta{position:static;flex-wrap:nowrap;gap:20px;background:linear-gradient(#191816,#191816) padding-box,linear-gradient(100deg,var(--una,#5fd0d6),#d5e26a 55%,#f5f0e6) border-box;border:2px solid transparent;border-radius:12px;padding:16px 18px;}.resulta>div{flex:1 1 auto;min-width:0;gap:6px}.resulta p{margin:0}.resulta p b{font-size:16px;font-weight:500;line-height:1.4;color:var(--puti)}.resulta output{white-space:pre-line;font-size:15px;line-height:1.6;color:var(--hina)}
+.resulta mark{background:linear-gradient(var(--kulay),var(--kulay)) no-repeat 0 100%/0 2px;color:var(--kulay);font-weight:500}.resulta mark.wala{color:var(--basa)}.resulta button{flex:none}.resulta button:not(.susunod):not(.ok){background:var(--puti);color:var(--itim);border-color:var(--puti)}
+.resulta mark.bago{animation:marker 1.2s ease-out}@keyframes marker{0%{background-size:0 2px}35%,75%{background-size:100% 2px}100%{background-size:100% 2px;background-position:0 100%}}
+.mga-haba input:checked+span,.mga-tinig input:checked+span{border-color:var(--kulay);box-shadow:inset 0 0 0 1px var(--kulay);background:color-mix(in srgb,var(--kulay) 16%,var(--itim))}
+@media(max-width:640px){.sagot.resulta{flex-wrap:wrap;padding:12px 14px;gap:10px}.resulta>div{flex-basis:100%}.resulta output{font-size:14px;line-height:1.5}}@media(prefers-reduced-motion:reduce){.resulta mark.bago{animation:none}}
+@media(max-width:900px){.mga-haba{grid-template-columns:1fr 1fr}}
+
+.dikit{position:sticky;bottom:0;display:grid;gap:8px;padding:10px 0 12px;background:var(--itim);box-shadow:0 -14px 18px 0 var(--itim)}.dikit[hidden]{display:none}.dikit .tatak{margin:0;font-size:18px;font-weight:500;line-height:1.3;color:var(--puti)}#pili .dikit .sagot{margin-top:0}
+@media(max-width:640px){.dikit{gap:6px;padding:6px 0 8px}.dikit .tatak{font-size:16px}}
+#ok-iskrip{margin-top:16px}#ok-iskrip[hidden]{display:none}#tinig{scroll-margin-top:90px}
+#voice-ako{display:grid;gap:inherit}#voice-ako[hidden],.kay-gemini[hidden]{display:none}
+.linya .lista+.tama{margin-top:20px}
+.linya .opsyonal{margin-top:26px;font-size:20px}.opsyonal+p{margin-top:8px}.opsyonal+p+.lista{margin-top:12px}.linya p+.tama{margin-top:26px}
+
+#tools .pangkat{margin-top:0}#tools p+.pangkat{margin-top:20px;border-top:1px solid var(--guhit)}#tools .pangkat h3{font-size:20px}.pangkat summary h3{flex:1}.pangkat summary em{font:400 13px/1 var(--fmono);color:var(--hina)}.pangkat>div .mga-tool{margin-top:0}
+@media(max-width:900px){.niches{grid-template-columns:1fr}.grupo{grid-template-columns:repeat(2,minmax(0,1fr))}.grupo>p{grid-column:1/-1}.grupo button{align-content:start}}
+@media(max-width:480px){.grupo button{padding:10px 11px;font-size:14px}.grupo button b{font-size:15px}}
+.linya .lista+.maliit{margin-top:14px}
+
+.pili fieldset[hidden],.pili p[hidden],#ideya[hidden],#walang-pili[hidden]{display:none}.walang-kahon{margin-top:0}.walang-kahon.kulang{margin-top:10px}#kahon-ideya,#kahon-boses{outline:0}#ideya .chips span{min-width:46px;text-align:center}
+
+.grupo{align-items:start}.niche{display:grid;grid-template-columns:1fr auto;border:1px solid #3d3a35;border-radius:10px;background:color-mix(in srgb,var(--kulay) 7%,var(--itim))}
+.niche button,.niche button:hover,.niche button[aria-pressed=true]{display:block;border:0;background:none;box-shadow:none;border-radius:10px}
+.niche [data-niche]{padding:12px 4px 12px 14px;font-size:16px;font-weight:500;color:var(--puti);min-height:48px}
+.niche .hal{width:44px;min-height:48px;padding:0;text-align:center;font:400 20px/1 var(--fmono);color:var(--hina)}.hal::after{content:"+"}.hal[aria-expanded=true]::after{content:"−"}.niche .hal:hover{color:var(--puti)}
+.niche ul{grid-column:1/-1;list-style:none;display:grid;gap:5px;margin:0;padding:0 14px 14px}.niche ul[hidden]{display:none}.niche ul li{position:relative;margin:0;padding:0 0 0 13px;font-size:13px;line-height:1.4;color:var(--basa)}.niche ul li::before{content:"";display:block;position:absolute;left:0;top:7px;width:4px;height:4px;margin:0;border-radius:50%;background:var(--kulay)}
+.niche:hover{border-color:var(--kulay)}.niche:has([aria-pressed=true]){border-color:var(--kulay);box-shadow:inset 0 0 0 1px var(--kulay);background:color-mix(in srgb,var(--kulay) 20%,var(--itim))}
+@media(max-width:480px){.niche [data-niche]{font-size:15px;padding-left:11px}.niche .hal{width:38px}.niche ul{padding:0 11px 12px}}
+
+
+body{background:var(--itim)}
+.grupo>p{color:var(--hina)}
+.niche,.grupo .niche button{background:transparent}.niche{background:var(--kahon)}
+.niche:has([aria-pressed=true]),.mga-haba input:checked+span,.mga-tinig input:checked+span,.mga-wika input:checked+span{border-color:var(--ginto);box-shadow:inset 0 0 0 1px var(--ginto);background:var(--kahon)}
+.niche ul li::before{background:var(--hina)}
+.sagot.resulta{background:var(--kahon);border:1px solid #57534b}
+.resulta mark,.resulta mark.wala{background:none;color:var(--puti)}.resulta mark.wala{color:var(--hina)}
+.tama b{color:var(--puti)}.tama::before{content:"\2713";color:var(--tapos);font-weight:600;margin-right:.5em}
+.hakbang .babala{background:var(--kahon)}.babala b{color:var(--puti)}.babala b:first-child{color:var(--babala)}
+.kulang-pa{border-color:#57534b;color:var(--hina)}
+.mga-mali h3 i{color:var(--hina)}.mga-mali .ok{color:var(--puti)}
+.tanda.oo{color:var(--basa);border-color:#57534b}
+
+
+:root{--itim:#0d0d0d;--kahon:#161616;--guhit:#292929;--puti:#f5f4f1;--basa:#c6c4bf;--hina:#98958f}
+.taas{background:#0d0d0de6}
+button,.pindot,.sub,.dulo .pindot{font:500 15px/1.2 var(--fteksto);letter-spacing:0;text-transform:none;border-radius:10px;border-color:#4a4a4a}
+.dulo .pindot{padding:14px 20px}
+.mono,.etiketa{font-family:var(--fteksto);font-weight:400;font-size:14px;letter-spacing:0;text-transform:none}
+.meta b{font-weight:500}
+.code,.kuha,.sagot.resulta,.hakbang .babala,.laman .buklat,.kulang-pa,.sundan{background:var(--kahon);border:1px solid var(--guhit);border-radius:12px}
+.kulang-pa{background:transparent;border-style:dashed;border-color:#4a4a4a}.laman .buklat{background:transparent}
+.niche,.mga-wika label>span,.chips span{background:var(--kahon);border-color:var(--guhit);border-radius:10px}
+.niche:hover,.mga-wika label:hover span,.chips label:hover span{border-color:#5a5a5a}
+.niche:has([aria-pressed=true]),.mga-haba input:checked+span,.mga-tinig input:checked+span,.mga-wika input:checked+span,.chips input:checked+span{border-color:var(--ginto);box-shadow:inset 0 0 0 1px var(--ginto);background:var(--kahon);color:var(--puti)}
+.mga-wika em i{font-family:var(--fteksto);font-size:14px}
+.tanda{font-family:var(--fteksto);font-size:13px;border:0;padding:0;color:var(--hina)}.tanda.oo{color:var(--hina)}.tanda.bawal{color:var(--babala)}
+.pangkat summary em{font-family:var(--fteksto)}
+.tv{box-shadow:none!important;border:1px solid var(--guhit);border-radius:12px;overflow:hidden}
+.sub{border:1px solid #4a4a4a}
+.dulo{background:transparent;border-top:1px solid var(--guhit);color:var(--basa)}.dulo .loob{padding-top:48px;padding-bottom:48px;gap:20px}.dulo h2{color:var(--puti);font-size:25px;line-height:1.2;letter-spacing:-.01em}.dulo .pindot{background:transparent;color:var(--puti)}
+#natapos{background:var(--kahon);border:1px solid var(--guhit);border-radius:12px}
+.susunod,.susunod:hover,.resulta button.susunod{background:var(--ginto);border-color:var(--ginto);color:#15110a}
+
+
+body{font-size:17px;line-height:1.5}
+.lista,.laman ol,.sunod{gap:7px}
+.teksto,.hakbang,.laman{gap:14px}
+.hakbang,.ayos{margin-top:32px!important;padding-top:28px}
+.linya,.linya+.linya{margin-top:24px;padding-top:24px}
+.linya+.teksto:not(.linya){margin-top:32px!important}
+.linya .kuha+.bahagi,.linya p+.bahagi{margin-top:18px}
+.laman>.bahagi:not(:first-child){margin-top:12px}.laman>.bahagi+*{margin-top:-6px}
+.bahagi+.lista{margin-top:10px}
+.linya .opsyonal{margin-top:18px}.opsyonal+p{margin-top:4px}.opsyonal+p+.lista{margin-top:8px}
+.linya .lista+.tama,.linya p+.tama{margin-top:16px}
+.padala{margin-top:18px}
+.pili,#pili{gap:24px}.pili legend.seksyon{margin-bottom:10px}.seksyon small{font-size:16px;line-height:1.4;margin-top:2px}
+.mga-wika label>span{gap:6px;padding:12px 14px}.niches{gap:12px 20px}.grupo{gap:6px}
+.mga-mali{gap:16px}.mga-mali>div{gap:4px}
+.kulang-pa{padding:10px 14px}.hakbang .babala{padding:14px 16px}.kuha{padding:18px 20px}
+.sagot.resulta{padding:12px 16px}.resulta output{line-height:1.5}
+.buklat summary{min-height:48px;padding:10px 0}.buklat>div{gap:12px;padding:0 0 16px}
+td:first-child,td{line-height:1.5}
+.paa p{line-height:1.5}
+@media(max-width:640px){body{font-size:16px}.hakbang,.ayos{margin-top:28px!important;padding-top:24px}}
+
+
+.kailangan{margin-top:14px;font-size:16px;color:var(--basa)}
+#h1 .padala{display:none;margin-top:0}
+#tools .pangkat .teksto,#tools .pangkat>div{gap:12px}#tools .reel{margin:0}
+#tanong .buklat summary{min-height:44px}#tanong .mga-tanong .buklat:last-child{border-bottom:0}
+@media(max-width:1023px){.hati #h1{order:1}.hati{padding-top:28px}}
+@media(max-width:640px){#h1 .kuha{grid-template-columns:1fr}#h1{margin-top:20px!important;padding-top:20px}}
+@media(max-width:820px) and (hover:none){#h1 .padala{display:grid}}
+.buklat[open] .buklat:not([open]) summary::after{content:"+"}
+
+
+
+.hakbang,.teksto+.hakbang{margin-top:0!important;padding:0;gap:0;border-top:1px solid var(--guhit)}
+.pambungad{padding-bottom:28px}
+.hakbang .ulo{display:block;margin:0}
+.ulo button,.ulo button:hover{display:flex;align-items:center;justify-content:flex-start;gap:16px;width:100%;min-height:68px;padding:14px 0;border:0;border-radius:0;background:none;text-align:left;font:500 22px/1.25 var(--fpamagat);letter-spacing:-.01em;color:var(--puti);white-space:normal}
+.ulo button::after{content:"";flex:none;width:9px;height:9px;margin:0 4px 4px auto;border:solid var(--hina);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);transition:transform .2s ease-out}
+.bukas .ulo button::after{transform:rotate(225deg);margin-bottom:-4px}
+.hakbang .bilog{flex:none;display:grid;place-items:center;width:32px;height:32px;border:1px solid #4a4a4a;border-radius:50%;font:500 15px/1 var(--fteksto);letter-spacing:0;color:var(--basa)}
+.bukas .bilog{border-color:var(--puti);color:var(--puti)}.ayos-na .bilog{border-color:var(--tapos);color:var(--tapos)}
+.may-js .hakbang:not(.bukas) .ulo button{color:var(--basa)}.may-js .hakbang:not(.bukas) .ulo button:hover{color:var(--puti)}
+.may-js .hakbang:not(.bukas) .laman{display:none}
+.hakbang .laman{margin:0;padding:2px 0 32px 48px}
+
+.mga-step{display:none}
+.mga-step ol{list-style:none;margin:0;padding:0;display:grid}
+.mga-step button,.mga-step button:hover{display:grid;grid-template-columns:22px 1fr;gap:8px;justify-items:start;align-items:start;width:100%;min-height:0;padding:7px 0;border:0;border-radius:4px;background:none;text-align:left;font:400 15px/1.35 var(--fteksto);color:var(--hina)}
+.mga-step button:hover,.mga-step .dito button{color:var(--puti)}.mga-step .dito button{font-weight:500}.mga-step .ok-na i{color:var(--tapos)}.mga-step i{font-style:normal}
+@media(min-width:1024px){.mga-step{display:block}.gilid{gap:22px}}
+.sundan{display:flex;align-items:center;gap:12px;padding:0;border:0;background:none;border-radius:0}.sundan>img{flex:none;width:40px;height:40px}.sundan>div{flex:1;min-width:0}.sundan p{font-size:14px;line-height:1.4;color:var(--hina);margin:0}.sundan p b{display:block;font-size:15px;color:var(--puti)}.sundan .sub{margin:0;width:auto;min-height:38px;padding:9px 14px;font-size:14px}
+@media(min-width:1024px){.sundan{border-top:1px solid var(--guhit);padding-top:20px}}
+
+.bahagi,.pili legend.seksyon,#tools .pangkat h3,.mga-mali h3,.dikit .tatak{font-family:var(--fteksto);font-weight:500;font-size:18px;line-height:1.35;letter-spacing:0}
+.seksyon small{font-size:15px}.ayos>h2,.dulo h2{font-family:var(--fteksto);font-weight:500;font-size:22px;line-height:1.3;letter-spacing:0}
+#natapos h2{font-size:24px}
+
+.hakbang+#natapos+.ayos,#gawa{margin-top:0!important}
+.tama,.babala,.hakbang .babala{position:relative;background:none;border:0;border-radius:0;padding:0 0 0 28px}
+.tama::before,.babala::before{position:absolute;left:0;top:.2em;margin:0;width:18px;height:18px;display:grid;place-items:center;border-radius:50%;font:500 12px/1 var(--fteksto)}
+.tama::before{content:"\2713";border:1px solid var(--tapos);color:var(--tapos)}
+.babala::before{content:"!";border:1px solid var(--babala);color:var(--babala)}.babala b:first-child{color:var(--puti)}
+.laman .buklat,.laman .buklat:last-of-type{border:0;border-top:1px solid var(--guhit);border-bottom:1px solid var(--guhit);border-radius:0;padding:0}
+.mga-wika label>span{border-color:#333}.niche,.chips span{border-color:#333}
+@media(max-width:1023px){.hati .hakbang,.hati #h1,.hati #natapos{order:1}.hati .gilid .tv{order:2;margin-top:36px}}
+@media(max-width:640px){.hakbang,#h1{margin-top:0!important;padding-top:0}.ulo button,.ulo button:hover{font-size:19px;gap:12px;min-height:60px}.hakbang .bilog{width:28px;height:28px;font-size:14px}.hakbang .laman{padding-left:0}.pambungad{padding-bottom:20px}}
+@media(prefers-reduced-motion:reduce){.ulo button::after{transition:none}}
+
+
+:root{--puti:#f4f4f5;--basa:#b4b4ba;--hina:#8b8b92;--tapos:#38a0ff;--babala:#e39a63}
+b,strong{color:#e2e2e6}
+main a:not(.pindot):not(.sub),.link,.paa a{color:#e2e2e6;text-decoration-color:#5c5c63}
+main a:not(.pindot):not(.sub):hover,.link:hover,.paa a:hover{color:#fff;text-decoration-color:var(--ginto)}
+.tama b,.babala b,.babala b:first-child{color:#e2e2e6}
+.seksyon small{color:var(--hina)}.bahagi,.pili legend.seksyon{color:var(--puti)}
+.mga-wika b,.niche [data-niche]{color:#e2e2e6}.mga-wika input:checked+span b,.niche [data-niche][aria-pressed=true]{color:#fff}
+.resulta output{color:var(--hina)}.resulta mark{color:#e2e2e6}
+.code pre,.sagot output{color:#e2e2e6}.laman li code,.laman p code{color:#e2e2e6}
+.sagot.resulta output{color:var(--hina)}
+body:not([data-wika=dalawa]) .may-dalawa{display:none}
+
+
+.hero{position:relative;isolation:isolate;overflow:hidden;margin-top:calc(var(--taas)*-1);background:#050506;border-bottom:1px solid var(--guhit)}
+.hero .loob{position:relative;z-index:2;display:flex;align-items:flex-end;min-height:clamp(500px,74svh,720px);padding-top:calc(var(--taas) + 48px);padding-bottom:52px}
+.eksena{position:absolute;inset:0 0 0 auto;width:var(--lapad);overflow:hidden;z-index:0;-webkit-mask:linear-gradient(90deg,transparent 1%,#0003 14%,#000 var(--linaw,55%)),linear-gradient(0deg,transparent 1%,#0008 calc(var(--baba,42%)*.4),#000 var(--baba,42%));-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 1%,#0003 14%,#000 var(--linaw,55%)),linear-gradient(0deg,transparent 1%,#0008 calc(var(--baba,42%)*.4),#000 var(--baba,42%));mask-composite:intersect}
+.eksena video{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--tutok,50% 35%)}
+.eksena::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#050506b3 0,#05050600 20%)}
+
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .pambungad{width:100%;padding:0}
+.hero .meta{margin-bottom:20px;color:#c9c9ce}
+.hero h1{max-width:min(100%,900px);font-size:clamp(40px,5.5vw,84px);line-height:.98;letter-spacing:-.045em;text-shadow:0 2px 40px #000a}
+.hero h1 span:not(.nb){display:block}
+.hero h1 .ikalawa{margin-top:.62em;font-size:.4em;line-height:1.2;letter-spacing:-.02em;font-weight:500;color:#dcdce0;max-width:22em}
+.hero .kailangan{max-width:50ch;margin-top:16px}
+.simula{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:26px}
+.simula .pindot{min-height:52px;padding:15px 24px;font-size:16px}
+.simula .una-na,.simula .una-na:hover{background:var(--ginto);border-color:var(--ginto);color:#15110a}.simula .una-na:hover{background:#ffd874}
+.simula .una-na{min-width:168px}
+.tungkol-eksena{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:14px;color:#a6a6ad}
+.tungkol-eksena button{flex:none;min-height:40px;padding:8px 14px;font-size:14px;background:#0d0d0d80;border-color:#4a4a50}
+.hero+.hati{padding-top:40px}
+.hero+.hati .hakbang:first-child{border-top:0}
+
+.taas{transition:background .25s ease-out,border-color .25s ease-out}
+.taas.malinaw{background:transparent;border-color:transparent;backdrop-filter:none}
+
+.ulo button,.ulo button:hover{font-size:25px;letter-spacing:-.02em;min-height:80px}
+.hakbang .bilog{width:36px;height:36px}.hakbang .laman{padding-left:52px;padding-bottom:40px}
+@media(prefers-reduced-motion:no-preference){
+.eksena{animation:lumiwanag 1.6s ease-out both}.eksena video{animation:lumapit 5s cubic-bezier(.16,1,.3,1) both}
+.hero .pambungad>*{animation:umangat .8s cubic-bezier(.16,1,.3,1) both}.hero .pambungad>:nth-child(2){animation-delay:.08s}.hero .pambungad>:nth-child(n+3){animation-delay:.18s}}
+@keyframes lumiwanag{from{opacity:.4}}@keyframes lumapit{from{transform:scale(1.07)}}@keyframes umangat{from{transform:translateY(18px)}}
+@media(max-width:1023px){.hero .loob{max-width:912px}.eksena{width:78%}.hero+.hati{padding-top:20px}}
+@media(max-width:640px){
+.hero .loob{min-height:0;padding-top:min(88vw,400px);padding-bottom:32px}
+.eksena{inset:0 0 auto;width:100%;height:min(128vw,580px);-webkit-mask:linear-gradient(0deg,transparent 1%,#0003 20%,#000 62%);mask:linear-gradient(0deg,transparent 1%,#0003 20%,#000 62%)}
+.hero h1{font-size:clamp(34px,10.4vw,44px)}.hero h1 .ikalawa{font-size:.48em}
+.simula{display:grid;margin-top:22px}.tungkol-eksena{margin-top:20px;justify-content:space-between}
+.ulo button,.ulo button:hover{font-size:20px;min-height:64px}.hakbang .bilog{width:30px;height:30px}.hakbang .laman{padding-left:0;padding-bottom:32px}}
+
+@media(min-width:641px){.hero h1{font-size:clamp(34px,4.5vw,76px)}.hero h1 span:first-child{max-width:7.6em}.hero h1 .ikalawa{font-size:.46em}.hero .kailangan{max-width:38ch}}
+@media(min-width:641px) and (max-width:1023px){.eksena{width:54%}}
+@media(min-width:641px) and (max-width:1023px){.hero .meta i{width:12px}}
+
+.dikit{box-shadow:none;border-top:1px solid var(--guhit)}.dikit::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% + 1px);height:56px;pointer-events:none;background:linear-gradient(0deg,var(--itim),transparent)}
+
+.paa .pataas{justify-self:start;margin-bottom:20px;gap:10px;background:transparent;color:var(--puti);text-decoration:none}.paa .pataas::after{content:"";width:8px;height:8px;margin-top:4px;border:solid currentColor;border-width:1.5px 0 0 1.5px;transform:rotate(45deg)}
+@media(max-width:640px){.paa .pataas{justify-self:stretch}}
+
+@media(min-width:641px){.hero .loob{padding-top:calc(var(--taas) + 20px);padding-bottom:34px}.hero h1{font-size:clamp(34px,4vw,72px)}.hero .meta{margin-bottom:16px}.simula{margin-top:20px}.tungkol-eksena{margin-top:20px}}
+
+.tuwid{display:flex;align-items:center;gap:16px;min-height:80px;padding:14px 0;outline:0;font:500 25px/1.25 var(--fpamagat);letter-spacing:-.02em;color:var(--puti)}
+#hinto{position:absolute;z-index:3;right:24px;bottom:20px;width:44px;height:44px;min-height:0;padding:0;border-radius:50%;background:#0d0d0d99;border-color:#5a5a60}
+#hinto::before{content:"";width:10px;height:12px;border:solid var(--puti);border-width:0 3px}
+#hinto.nakahinto::before{width:0;height:0;margin-left:3px;border:solid transparent;border-width:7px 0 7px 11px;border-left-color:var(--puti)}
+@media(max-width:640px){.tuwid{font-size:20px;gap:12px;min-height:64px}.hero .loob{padding-top:min(72vw,400px)}.eksena{height:min(106vw,560px)}#hinto{right:16px;top:calc(var(--taas) + 8px);bottom:auto}}
+@media(max-width:640px){.hero .loob{padding-top:min(86vw,420px)}.eksena{height:min(98vw,480px)}.eksena video{object-position:50% 45%}.eksena{-webkit-mask:linear-gradient(0deg,transparent 1%,#000 22%);mask:linear-gradient(0deg,transparent 1%,#000 22%)}}
+
+.eksena{top:var(--taas)}.eksena::after{background:linear-gradient(180deg,#050506 0,#05050600 9%)}
+@media(max-width:640px){.hero .loob{padding-top:min(101vw,470px)}.eksena{height:min(86vw,420px)}.eksena::after{background:linear-gradient(180deg,#050506 0,#05050600 9%)}.eksena video{object-position:50% 34%}#hinto{top:auto;bottom:16px}}
+
+.mga-wika label,.mga-wika label>span,.mga-wika label>span>*{min-width:0}
+.mga-wika label>span{overflow-wrap:break-word}
+@media(max-width:1399px){.mga-haba{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dikit{margin-left:-3px;margin-right:-3px;padding-left:3px;padding-right:3px}
+.paa .mga-link{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+.shot{display:grid;gap:10px;justify-items:start}
+.shot img,.shot video{display:block;max-width:100%;height:auto;border:1px solid var(--guhit);border-radius:12px;background:#0d0d0d}
+.shot.patayo video{width:min(100%,300px)}
+.shot figcaption{font-size:14px;line-height:1.5;color:var(--hina)}
+.halimbawa{margin-top:8px}
+.halimbawa button{min-height:40px;padding:8px 14px;font-size:14px}
+
+.mga-gawa{display:grid;gap:12px;scroll-margin-top:calc(var(--taas) + 24px)}
+.mga-gawa>p{font-size:15px}
+.mga-gawa ul{list-style:none;display:flex;gap:8px}
+.gawa,.gawa:hover{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:8px;width:96px;height:100%;min-height:0;padding:0;border:0;border-radius:8px;background:none;text-align:left;white-space:normal;cursor:pointer}
+.gawa b{color:var(--puti);font-size:13px;line-height:1.25;font-weight:500}
+.tel-s i{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#0d0d0dcc}
+.tel-s i::after{content:"";position:absolute;left:10px;top:8px;border:solid transparent;border-width:5px 0 5px 8px;border-left-color:#fff}
+@media(hover:hover){.gawa:hover .tel-g{background:linear-gradient(135deg,#ffe2ae,#d9a868 45%,#ffd79a)}.gawa:hover b{text-decoration:underline;text-underline-offset:3px}}
+#sine{width:min(92vw,calc((100dvh - 100px)/1.74));max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;color:var(--puti);overflow:hidden}
+#sine::backdrop{background:#0d0d0df2}
+#sine div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px}
+#sine p{font-size:14px;line-height:1.35;color:var(--puti)}
+#sine button{flex:none;min-height:40px;padding:8px 14px;font-size:14px}
+#sine video{display:block;width:100%;height:100%;object-fit:cover;object-position:0 5.43cqw;background:#020204}
+#sine video:fullscreen{object-fit:contain;object-position:center}
+#sine canvas{position:absolute;left:0;top:0;width:100%;height:5.6cqw;pointer-events:none}
+
+@media(min-width:1024px) and (max-height:860px){.hero .loob{min-height:calc(100svh - 205px);padding-top:calc(var(--taas) + 12px);padding-bottom:20px}.hero h1{font-size:clamp(34px,3.2vw,48px)}.hero h1 span:first-child{max-width:12em}.hero h1 .ikalawa{margin-top:.4em}.hero .meta{margin-bottom:12px}.hero .kailangan{margin-top:12px}.hero+dialog+.hati{padding-top:12px}}
+@media(min-width:1024px) and (min-height:861px){.hero+dialog+.hati{padding-top:32px}}
+.hero+dialog+.hati .hakbang:first-child{border-top:0}
+
+.mga-gawa{justify-items:center;padding:8px 0}.mga-gawa>p{text-align:center}
+
+.mga-gawa ul{gap:10px}.gawa,.gawa:hover{width:112px;align-items:center}.gawa b{white-space:nowrap}
+@media(max-width:640px){.gawa,.gawa:hover{width:min(112px,calc((100vw - 68px)/3))}.gawa b{font-size:12px}}
+@media(max-width:359px){.gawa b{font-size:10.5px}}
+
+@media(min-width:1024px){.mga-gawa{justify-items:end}}
+
+.tel{display:block;width:100%;container-type:inline-size}
+.tel-g{display:block;padding:1.5cqw;border-radius:12.4cqw;background:linear-gradient(135deg,#e9c08a,#8d6c4b 40%,#b48a5c 70%,#f0c78f)}
+.tel-s{position:relative;display:block;height:170.3cqw;overflow:hidden;border:1.36cqw solid #020204;border-radius:11cqw;background:#020204}
+.tel-s img{display:block;width:100%;height:100%;object-fit:cover}
+.tel-n{position:absolute;left:50%;top:-.2cqw;width:26.2cqw;height:8.73cqw;margin-left:-13.1cqw;pointer-events:none}
+
+.eksena video{filter:brightness(.82)}
+
+#kahon-tao:not([hidden]){display:grid;gap:16px;margin-top:16px}
+#kahon-tao>*{margin-top:0;margin-bottom:0}
+
+.tv.malapit-na{aspect-ratio:auto;background:var(--kahon)}.tv.malapit-na>img{display:block;height:auto;aspect-ratio:16/9}.tv.malapit-na::after{content:none}.tv.malapit-na p{position:static;display:block;padding:12px 16px;font:500 14px/1.4 var(--fteksto);letter-spacing:0;text-transform:none;color:var(--basa)}
+@media(max-width:1023px){.gilid .tv.malapit-na{margin-bottom:32px}}
+</style></head><body>
+<header class="taas"><div class="loob"><a href="#" class="tatak"><img src="assets/klikturo-icon.svg" alt="" width="30" height="30">Klikturo</a><span class="mono" id="bilang">0 of 8 done</span></div><div class="guhitan" role="progressbar" aria-label="Mga natapos na step" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><i></i></div></header>
+<main><section class="hero" style="--tutok:50% 42%;--lapad:min(47%,860px)"><div class="eksena" aria-hidden="true"><video src="assets/zackd-hero-sibuyas.mp4" poster="assets/zackd-hero-sibuyas.jpg" muted loop playsinline preload="auto"></video></div><div class="loob"><div class="pambungad"><p class="meta mono">Guide <i></i>Dec 2026 <i></i>8 steps</p><h1><span>Gumawa ng Zack&nbsp;D Style 3D&nbsp;Shorts</span> <span class="ikalawa">nang LIBRE Gamit ang Gemini (with Free Skill)</span></h1><p class="kailangan">Kailangan: computer, <a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a> at Google account, 18 years old pataas. Walang program na <span class="nb">i-install</span>.</p></div></div><button type="button" id="hinto" aria-label="Pause"></button></section>
+<dialog id="sine" aria-label="Sample video"><div><p></p><button type="button">Close</button></div><span class="tel"><span class="tel-g"><span class="tel-s"><video controls playsinline preload="none" width="720" height="1280"></video><canvas width="720" height="43" aria-hidden="true"></canvas><svg class="tel-n" viewBox="-135 -2 270 90" aria-hidden="true"><path fill="#020204" d="M-135-2V0C-85 0-70 12-53 41-36 71-22 83 0 83S36 71 53 41C70 12 85 0 135 0V-2z"/><circle cy="43" r="21.5" fill="#23262e"/><circle cy="43" r="16.8" fill="#0a1020"/><circle cy="43" r="9" fill="#1f3d78"/><circle cx="-6" cy="36.5" r="3.7" fill="#a9c4ff"/></svg></span></span></span></dialog>
+<div class="loob hati"><div>
+
+<section class="hakbang" id="h1"><h2 class="ulo"><span class="tuwid" tabindex="-1"><span class="bilog" aria-hidden="true">1</span><span>Download the skill</span></span></h2><div class="laman" id="l1">
+<div class="kuha"><div><p><b>Free skill: Klikturo Zack D Style</b></p><p>Isang zip, 349 KB.</p></div><a class="pindot aksyon" href="downloads/klikturo-zack-d-style.zip" download>Download skill</a></div>
+<div class="padala"><p>Naka-cellphone ka? <span class="nb">I-send</span> ang page sa sarili mo, tapos buksan sa computer.</p><button id="padala" data-link="">Send link</button></div>
+<p class="babala"><b>Huwag <span class="nb">i-extract</span> ang zip.</b> Buo itong <span class="nb">ia-upload</span> sa Gemini.</p>
+<div class="mga-gawa" id="samples"><ul aria-label="Sample videos"><li><button type="button" class="gawa" data-video="assets/zackd-sample-tiyan.mp4" data-pamagat="Human Body: Bakit tumutunog ang tiyan?" aria-label="Play: Human Body, Bakit tumutunog ang tiyan?"><b>Human Body</b><span class="tel"><span class="tel-g"><span class="tel-s"><img src="assets/zackd-phone-tiyan.jpg" data-poster="assets/zackd-card-tiyan.jpg" width="320" height="569" alt=""><i aria-hidden="true"></i><svg class="tel-n" viewBox="-135 -2 270 90" aria-hidden="true"><path fill="#020204" d="M-135-2V0C-85 0-70 12-53 41-36 71-22 83 0 83S36 71 53 41C70 12 85 0 135 0V-2z"/><circle cy="43" r="21.5" fill="#23262e"/><circle cy="43" r="16.8" fill="#0a1020"/><circle cy="43" r="9" fill="#1f3d78"/><circle cx="-6" cy="36.5" r="3.7" fill="#a9c4ff"/></svg></span></span></span></button></li><li><button type="button" class="gawa" data-video="assets/zackd-sample-sibuyas.mp4" data-pamagat="Food and Kitchen: Bakit nakakaiyak ang sibuyas?" aria-label="Play: Food and Kitchen, Bakit nakakaiyak ang sibuyas?"><b>Food and Kitchen</b><span class="tel"><span class="tel-g"><span class="tel-s"><img src="assets/zackd-phone-sibuyas.jpg" data-poster="assets/zackd-card-sibuyas.jpg" width="320" height="569" alt=""><i aria-hidden="true"></i><svg class="tel-n" viewBox="-135 -2 270 90" aria-hidden="true"><path fill="#020204" d="M-135-2V0C-85 0-70 12-53 41-36 71-22 83 0 83S36 71 53 41C70 12 85 0 135 0V-2z"/><circle cy="43" r="21.5" fill="#23262e"/><circle cy="43" r="16.8" fill="#0a1020"/><circle cy="43" r="9" fill="#1f3d78"/><circle cx="-6" cy="36.5" r="3.7" fill="#a9c4ff"/></svg></span></span></span></button></li><li><button type="button" class="gawa" data-video="assets/zackd-sample-black-hole.mp4" data-pamagat="Space: Paano nabubuo ang black hole?" aria-label="Play: Space, Paano nabubuo ang black hole?"><b>Space</b><span class="tel"><span class="tel-g"><span class="tel-s"><img src="assets/zackd-phone-black-hole.jpg" data-poster="assets/zackd-card-black-hole.jpg" width="320" height="569" alt=""><i aria-hidden="true"></i><svg class="tel-n" viewBox="-135 -2 270 90" aria-hidden="true"><path fill="#020204" d="M-135-2V0C-85 0-70 12-53 41-36 71-22 83 0 83S36 71 53 41C70 12 85 0 135 0V-2z"/><circle cy="43" r="21.5" fill="#23262e"/><circle cy="43" r="16.8" fill="#0a1020"/><circle cy="43" r="9" fill="#1f3d78"/><circle cx="-6" cy="36.5" r="3.7" fill="#a9c4ff"/></svg></span></span></span></button></li></ul></div>
+<div class="hilera"><button class="aksyon" data-tapos="h1">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h2"><h2 class="ulo"><button type="button" data-bukas="h2" aria-expanded="true" aria-controls="l2"><span class="bilog" aria-hidden="true">2</span><span>Install the skill</span></button></h2><div class="laman" id="l2">
+<p>Isang beses mo lang itong gagawin.</p>
+<div class="hilera"><a class="pindot aksyon" href="https://gemini.google.com/" target="_blank" rel="noopener">Open Gemini</a></div>
+<ol><li><span class="nb">Mag-sign</span> in sa Google account mo.</li><li>Piliin ang <b>Task</b>, hindi Chat. Nasa itaas o ibaba ito ng message box.</li><li>Sa side panel, <span class="nb">i-click</span> ang <b>Customize</b>, tapos <b>Skills</b>. Kapag hindi mo ito makita, <span class="nb">i-click</span> muna ang <b>More</b>.</li><li><span class="nb">I-click</span> ang <b>+</b>, tapos <b>Upload</b>. <span class="nb">I-drag</span> dito ang zip.</li><li>Hintaying matapos ang upload, tapos <span class="nb">i-click</span> ang <b>Create</b>. Puwede itong umabot ng 3 minutes. Huwag munang <span class="nb">i-refresh</span> ang page.</li></ol>
+<figure class="shot"><img src="assets/zackd-shot-installed.jpg" width="574" height="148" loading="lazy" alt="Ang klikturo-zack-d-style sa listahan ng Installed sa Gemini"><figcaption>Ganito ang lalabas sa Skills. Puwedeng iba ang bilang ng naka-install sa iyo.</figcaption></figure>
+<p class="tama"><b>Tama ka kung</b> nasa listahan ng <b>Installed</b> ang <code>klikturo-zack-d-style</code>.</p>
+<details class="buklat"><summary><span>Error after Create?</span></summary><div><p><b>Skill name already exists:</b> <span class="nb">i-reload</span> ang page at tingnan ang <b>Installed</b>. Puwedeng naka-save na ito.</p></div></details>
+<div class="hilera"><button class="aksyon" data-tapos="h2">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h3"><h2 class="ulo"><button type="button" data-bukas="h3" aria-expanded="true" aria-controls="l3"><span class="bilog" aria-hidden="true">3</span><span>Open a new Task</span></button></h2><div class="laman" id="l3">
+<ol><li>Magbukas ng bagong chat at piliin ang <b>Task</b>.</li><li>Sa message box, <span class="nb">i-type</span> ang <b>@</b> nang <span class="nb">mag-isa</span>.</li><li>Kapag lumabas ang list, piliin ang <code>klikturo-zack-d-style</code>.</li><li><b>Huwag munang <span class="nb">i-send</span>.</b> Kukunin mo pa ang message sa Step 4.</li></ol>
+<figure class="shot"><img src="assets/zackd-shot-napili.jpg" width="574" height="212" loading="lazy" alt="Naka-Task at may klikturo-zack-d-style sa message box ng Gemini"><figcaption>Ganito dapat bago ka pumunta sa Step 4. Puwedeng nasa itaas o ibaba ng message box ang Task.</figcaption></figure>
+<p class="tama"><b>Tama ka kung</b> naka-Task ka, at kita ang skill sa message box.</p>
+<p class="babala"><b>Naka-Chat ka?</b> Hindi magagawa ni Gemini ang video doon. Puwedeng bumalik sa Chat habang naglo-load ang page, o kapag <b>Use now</b> ang pinindot mo. <span class="nb">I-check</span> muna bago <span class="nb">mag-send</span>.</p>
+<div class="hilera"><button class="aksyon" data-tapos="h3">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h4"><h2 class="ulo"><button type="button" data-bukas="h4" aria-expanded="true" aria-controls="l4"><span class="bilog" aria-hidden="true">4</span><span>Choose your niche and settings</span></button></h2><div class="laman" id="l4">
+<form class="pili" id="pili"><fieldset><legend class="seksyon">Niche <small>Pumili ng isa. Bibigyan ka ni Gemini ng 10 video ideas. <span class="nb">I-click</span> ang <b>+</b> para sa mga halimbawa.</small></legend><div class="niches"><div class="grupo" role="group" aria-label="Everyday life" style="--kulay:#f7c548"><p>Everyday life</p><div class="niche"><button type="button" data-niche="Human Body" aria-pressed="false">Human Body</button><button type="button" class="hal" aria-expanded="false" aria-label="Examples: Human Body"></button><ul hidden><li>Bakit tumutunog ang tiyan?</li><li>Bakit tayo humihikab?</li><li>Bakit kumukulubot ang daliri sa tubig?</li><li>Bakit tayo sinisinok?</li><li>Paano gumagaling ang sugat?</li></ul></div><div class="niche"><button type="button" data-niche="Food and Kitchen" aria-pressed="false">Food and Kitchen</button><button type="button" class="hal" aria-expanded="false" aria-label="Examples: Food and Kitchen"></button><ul hidden><li>Bakit nakakaiyak ang sibuyas?</li><li>Paano pumuputok ang popcorn?</li><li>Bakit umaapaw ang kumukulong gatas?</li><li>Bakit nangingitim ang hiniwang mansanas?</li><li>Paano umaalsa ang tinapay?</li></ul></div></div><div class="grupo" role="group" aria-label="Nature" style="--kulay:#f7c548"><p>Nature</p><div class="niche"><button type="button" data-niche="Animals and Insects" aria-pressed="false">Animals and Insects</button><button type="button" class="hal" aria-expanded="false" aria-label="Examples: Animals and Insects"></button><ul hidden><li>Bakit umiilaw ang alitaptap?</li><li>Paano kumakapit ang butiki sa kisame?</li><li>Bakit umuugong ang lamok?</li><li>Paano gumagawa ng sapot ang gagamba?</li><li>Paano <span class="nb">nag-iiba</span> ng kulay ang chameleon?</li></ul></div><div class="niche"><button type="button" data-niche="Space" aria-pressed="false">Space</button><button type="button" class="hal" aria-expanded="false" aria-label="Examples: Space"></button><ul hidden><li>Ano ang mangyayari sa katawan sa space?</li><li>Bakit nagbabago ang hugis ng Buwan?</li><li>Ano ang nasa loob ng Araw?</li><li>Paano nabubuo ang black hole?</li><li>Bakit lumulutang ang astronaut?</li></ul></div><div class="niche"><button type="button" data-niche="Weather and Disasters" aria-pressed="false">Weather and Disasters</button><button type="button" class="hal" aria-expanded="false" aria-label="Examples: Weather and Disasters"></button><ul hidden><li>Paano nabubuo ang bagyo?</li><li>Bakit lumilindol?</li><li>Paano pumuputok ang bulkan?</li><li>Bakit nauuna ang kidlat sa kulog?</li><li>Paano nabubuo ang tsunami?</li></ul></div></div></div>
+<div class="iba" id="kahon-topic"><label for="topic">I already have a topic</label><input type="text" id="topic" maxlength="140" autocomplete="off" placeholder="Hal. Bakit maalat ang dagat?"><small role="alert"></small></div></fieldset>
+<fieldset><legend class="seksyon">Duration <small>Gaano kahaba ang video?</small></legend><div class="mga-wika mga-haba" style="--kulay:#f7c548"><label><input type="radio" name="haba" value="30" checked><span><b>30s (recommended)</b><small>Isang tanong, isang sagot.</small></span></label><label><input type="radio" name="haba" value="45"><span><b>45s</b><small>May dalawa o tatlong parts.</small></span></label><label><input type="radio" name="haba" value="60"><span><b>60s</b><small>Mas detalyadong paliwanag.</small></span></label><label><input type="radio" name="haba" value="other"><span><b>Other</b><small>Ikaw ang bahala sa haba.</small></span></label></div>
+<div class="iba" id="kahon-haba" hidden><label for="haba">Ilang seconds?</label><input type="number" id="haba" min="15" max="600" step="1" inputmode="numeric" placeholder="Hal. 90"><small role="alert"></small></div>
+<p class="babala" id="paalala" hidden><b>Reminder:</b> habang humahaba ang video, mas matagal itong gawin. Baka hindi kayanin ng free limit ni Gemini. Mas mataas ang limit kapag naka-subscribe ka. <span id="paalala-haba"></span></p></fieldset>
+<fieldset><legend class="seksyon">Language <small>Saan mo ipo-post?</small></legend><div class="mga-wika"><label><input type="radio" name="wika" value="dalawa" checked><span><b>Both (recommended)</b><em><i>English</i> YouTube</em><em><i>Taglish</i> Facebook, TikTok, Instagram</em><small>One animation, two scripts, two voices.</small></span></label><label><input type="radio" name="wika" value="taglish"><span><b>Taglish only</b><em><i>Taglish</i> Facebook, TikTok, Instagram</em><small>Mas malapit sa Filipino viewers.</small></span></label><label><input type="radio" name="wika" value="english"><span><b>English only</b><em><i>English</i> YouTube</em><small>Mas maraming bansa ang makakaintindi.</small></span></label></div><p class="maliit">Recommended lang ito. Puwede mo pa ring <span class="nb">i-post</span> kahit saan.</p></fieldset>
+<fieldset><legend class="seksyon" id="tinig">Voice <small>Sino ang gagawa ng voice? Makikita mo muna ang script bago gawin ang voice.</small></legend><div class="mga-wika mga-tinig" style="--kulay:#f7c548"><label><input type="radio" name="tinig" value="gemini" checked><span><b>Gemini (recommended)</b><small>Siya ang gagawa. Wala kang <span class="nb">ia-upload</span>.</small></span></label><label><input type="radio" name="tinig" value="ako"><span><b>Your own voice</b><small>Gamitin ang Crikk, Ondoku, ElevenLabs, ibang AI voice, o sarili mong boses. <span class="nb">Ia-upload</span> mo ito kay Gemini.</small></span></label></div>
+<div class="iba" id="kahon-vid"><label for="vid">May Voice ID ka na? (optional)</label><input type="text" id="vid" maxlength="300" autocomplete="off" placeholder="I-paste dito ang Voice ID"><small role="alert"></small></div></fieldset>
+<div class="dikit"><p class="tatak" id="utos-label">Paste to Gemini</p><div class="sagot resulta"><div><output id="utos" aria-labelledby="utos-label"></output></div><button type="button" class="payak aksyon" data-kopya="utos">Copy message</button></div></div></form>
+<h3 class="bahagi">Send the message</h3>
+<ol><li><span class="nb">I-click</span> ang <b>Copy message</b> sa itaas.</li><li>Balik sa Gemini. <span class="nb">I-paste</span> ito kasunod ng skill, tapos <span class="nb">i-send</span>.</li><li>Hintayin ang sagot ni Gemini.</li></ol>
+<p class="tama"><b>Tama ka kung</b> <span id="tama-4"></span></p>
+<div class="hilera"><button class="aksyon" data-tapos="h4">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h5"><h2 class="ulo"><button type="button" data-bukas="h5" aria-expanded="true" aria-controls="l5"><span class="bilog" aria-hidden="true">5</span><span>Pick an idea and a voice</span></button></h2><div class="laman" id="l5">
+<p id="walang-pili" hidden>May topic at voice ka na, kaya wala kang pipiliin dito. <span class="nb">I-click</span> ang <b>Mark as done</b>.</p>
+<form class="pili" id="ideya"><fieldset class="may-ideas"><legend class="seksyon">Video idea <small>Anong number ang gusto mo sa 10 ideas ni Gemini?</small></legend><div class="chips"><label><input type="radio" name="ideya" value="1"><span>1</span></label><label><input type="radio" name="ideya" value="2"><span>2</span></label><label><input type="radio" name="ideya" value="3"><span>3</span></label><label><input type="radio" name="ideya" value="4"><span>4</span></label><label><input type="radio" name="ideya" value="5"><span>5</span></label><label><input type="radio" name="ideya" value="6"><span>6</span></label><label><input type="radio" name="ideya" value="7"><span>7</span></label><label><input type="radio" name="ideya" value="8"><span>8</span></label><label><input type="radio" name="ideya" value="9"><span>9</span></label><label><input type="radio" name="ideya" value="10"><span>10</span></label><label><input type="radio" name="ideya" value="iba"><span>Give me 10 more</span></label></div><p class="maliit">Kapag humingi ka ng 10 pa, babalik sa 1 ang mga number. Kung nasa unang list ang gusto mo, <span class="nb">i-type</span> ang buong title sa Gemini.</p><div class="iba walang-kahon"><span id="kahon-ideya" tabindex="-1"></span><small role="alert"></small></div></fieldset>
+<fieldset class="may-voices"><legend class="seksyon">Voice <small>Pakinggan ang 4 voice samples na ibibigay ni Gemini, tapos pumili ng isa.</small></legend><div class="mga-wika mga-haba mga-tinig" style="--kulay:#f7c548"><label><input type="radio" name="boses" value="Male 1"><span><b>Male 1</b><em>Parang 30s</em><small>Malinaw at kalmado, parang documentary.</small></span></label><label><input type="radio" name="boses" value="Male 2"><span><b>Male 2</b><em>Parang 20s</em><small>Masaya, parang nagkukuwento sa tropa.</small></span></label><label><input type="radio" name="boses" value="Female 1"><span><b>Female 1</b><em>Parang 30s</em><small>Matatag at mapagkakatiwalaan.</small></span></label><label><input type="radio" name="boses" value="Female 2"><span><b>Female 2</b><em>Parang 19 o 20</em><small>Mausisa at namamangha.</small></span></label></div><div class="iba walang-kahon"><span id="kahon-boses" tabindex="-1"></span><small role="alert"></small></div></fieldset>
+<div class="dikit"><p class="tatak" id="ideya-label">Paste to Gemini</p><div class="sagot resulta"><div><output id="sagot-ideya" aria-labelledby="ideya-label"></output></div><button type="button" class="payak aksyon" data-kopya="sagot-ideya">Copy answer</button></div></div>
+<p class="may-voices"><b><span class="nb">I-save</span> ang Voice ID</b> na kasama ng script. Ipe-paste mo ito sa Step 4 ng susunod mong video para pareho ang boses.</p>
+<p class="tama"><b>Tama ka kung</b> voiceover script at table ng sources ang sagot ni Gemini, at wala pang video. Sa isang test namin, wala pang 4 minutes ito.</p></form>
+<div class="hilera"><button class="aksyon" data-tapos="h5">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h6"><h2 class="ulo"><button type="button" data-bukas="h6" aria-expanded="true" aria-controls="l6"><span class="bilog" aria-hidden="true">6</span><span>Check and approve the script</span></button></h2><div class="laman" id="l6">
+<figure class="shot"><img src="assets/zackd-shot-script.jpg" width="574" height="466" loading="lazy" alt="Voiceover script ng sibuyas na video sa Gemini"><figcaption>Halimbawa ng voiceover script.</figcaption></figure>
+<figure class="shot"><img src="assets/zackd-shot-sources.jpg" width="574" height="440" loading="lazy" alt="Table ng claim at ng mismong pangungusap sa source"><figcaption>Halimbawa ng table ng sources. <span class="nb">I-scroll</span> pakanan para makita ang mga link na bubuksan mo.</figcaption></figure>
+<h3 class="bahagi">Fact check</h3>
+<ol><li>Buksan ang link ng bawat source. <span class="nb">I-check</span> kung nandoon ang sinasabi ng script.</li><li>Basahin nang malakas ang script. Palitan ang linyang hindi mo sasabihin nang ganoon.</li><li>Tingnan ang list ng downloads. Si Gemini ang susubok na kumuha ng mga ito. Kapag hindi niya makuha ang isang file, ikaw ang magda-download at <span class="nb">mag-a</span>-upload. May free sites sa <a href="#models">3D models</a>.</li></ol>
+<p class="babala"><b>Ikaw ang huling checker ng facts.</b> Kapag wala sa source ang sinasabi ng script, ipatanggal mo.</p>
+<form class="pili" id="iskrip"><fieldset><legend class="seksyon">Voiceover script <small>OK na ba sa iyo?</small></legend><div class="chips"><label><input type="radio" name="ayos" value="oo" checked><span>Approve</span></label><label><input type="radio" name="ayos" value="bago"><span>Change something</span></label></div><div class="iba" id="kahon-bago" hidden><label for="bago">Ano ang babaguhin?</label><input type="text" id="bago" maxlength="300" autocomplete="off" placeholder="Hal. Tanggalin ang line 3, wala ito sa source"><small role="alert"></small><p class="maliit">O pumili ng halimbawa, tapos palitan ang line number:</p><div class="chips halimbawa"><button type="button" data-lagay="Walang source ang line 2. Palitan mo ng fact na may source.">Walang source</button><button type="button" data-lagay="Gawin mong mas nakaka-curious ang line 1, pero huwag kang magdagdag ng facts.">Mahina ang simula</button></div></div></fieldset>
+<fieldset id="may-tao"><legend class="seksyon">Optional: add a 3D person <small>Para sa video na may tao, gaya ng sibuyas. Kapag may kumakain o umiinom, si Gemini mismo ang hihingi nito. Kung walang tao ang video mo, iwan sa No person.</small></legend><div class="chips"><label><input type="radio" name="tao" value="" checked><span>No person</span></label><label><input type="radio" name="tao" value="babae"><span>Babae</span></label><label><input type="radio" name="tao" value="lalaki"><span>Lalaki</span></label></div>
+<div id="kahon-tao" hidden><div class="kuha"><div><p><b id="tao-pangalan">3D model: Babae</b></p><p>Isang zip, <span id="tao-laki">3.0 MB</span>.</p></div><a class="pindot aksyon" id="tao-link" href="downloads/klikturo-babae.zip" data-babae="3.0 MB" data-lalaki="2.7 MB" download>Download 3D model</a></div>
+<ol><li><span class="nb">I-download</span> ang zip. <b>Huwag itong <span class="nb">i-extract</span>.</b></li><li>Sa parehong Task, <span class="nb">i-click</span> ang <b>+</b>, tapos <b>Files</b>. Piliin ang zip.</li><li>Kapag naka-attach na ito, <span class="nb">i-paste</span> ang message sa ibaba at <span class="nb">i-send</span>.</li></ol>
+<p class="maliit">Ready-made ang 3D model na ito. Galing ito sa Microsoft Rocketbox (MIT license), hindi gawa ni Gemini.</p></div></fieldset>
+<div class="dikit"><p class="tatak" id="bago-label">Paste to Gemini</p><div class="sagot resulta"><div><output id="sagot-bago" aria-labelledby="bago-label"></output></div><button type="button" class="payak aksyon" data-kopya="sagot-bago">Copy answer</button></div></div></form>
+<div class="hilera"><button class="aksyon" data-tapos="h6">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h7"><h2 class="ulo"><button type="button" data-bukas="h7" aria-expanded="true" aria-controls="l7"><span class="bilog" aria-hidden="true">7</span><span>Preview and final video</span></button></h2><div class="laman" id="l7">
+<div id="voice-ako" hidden><h3 class="bahagi">Upload your voice</h3>
+<p>Hindi kayang buksan ni Gemini ang voice tool mo, kaya ikaw ang gagawa at <span class="nb">mag-a</span>-upload ng audio.</p>
+<ol><li><span class="nb">I-copy</span> ang approved script mula kay Gemini.</li><li>Gawin ang MP3 sa voice tool mo. Isang file lang, at huminto nang sandali pagkatapos ng bawat line. <span class="nb">I-rename</span> as <code>voice.mp3</code>.</li><li class="may-en">Para sa English version, <code>voice-en.mp3</code> naman.</li><li>Sa parehong Task, <span class="nb">i-click</span> ang <b>+</b> at <span class="nb">i-upload</span> ang voice. <span class="nb">I-send</span> kasama ito:</li></ol>
+<div class="code"><button class="aksyon" type="button" data-kopya="ito-voice">Copy</button><pre id="ito-voice">Ito na ang voice. Ituloy mo ang video.</pre></div>
+<p class="maliit">Nasa hiwalay na tutorial ang paggawa ng AI voice. May free options sa <a href="#ai-voice">AI voice</a>.</p></div>
+<h3 class="bahagi">Preview</h3>
+<ol><li>Hintayin ang preview. Si Gemini ang gagawa ng 3D scenes, BGM, SFX at video.</li><li>Kapag huminto siya bago matapos, <span class="nb">i-send</span>: <b>Ituloy mo hanggang matapos.</b></li><li>Panoorin nang buo ang preview sa chat.</li><li><span class="nb">I-check</span> kung mas malakas ang boses kaysa sa music.</li><li class="kay-gemini">Pakinggan ang bawat salita. Kapag may mali, sabihin kung anong line.</li></ol>
+<p class="maliit">Sa isang test namin ng 45-second na Taglish video na may tao, wala pang 15 minutes ang preview. Mas matagal kapag dalawang language.</p>
+<p class="babala"><b>Gagamitin mo ba sa monetized video ang voice o BGM ni Gemini?</b> Basahin muna ang <a href="https://policies.google.com/terms" target="_blank" rel="noopener">terms ng Google</a>.</p>
+<p class="tama"><b>Tama ka kung</b> malinaw ang story kahit naka-mute, at tugma ang nakikita at captions sa voice.</p>
+<h3 class="bahagi">Want to change something?</h3>
+<p>Sabihin kung saang part, ano ang mali, at ano ang gusto mong makita. Palitan ang halimbawang ito ayon sa video mo.</p>
+<div class="code"><button class="aksyon" type="button" data-kopya="ayos-preview">Copy</button><pre id="ayos-preview">Sa 0:08, masyadong malayo ang camera. Ilapit mo sa mismong bagay, tapos ibigay ulit ang preview.</pre></div>
+<h3 class="bahagi">Final video</h3>
+<p>Kapag OK na ang preview, <span class="nb">i-send</span> ito. Mas matagal ito kaysa sa preview. Kapag huminto si Gemini bago matapos, <span class="nb">i-send</span> ulit ang <b>Ituloy mo hanggang matapos.</b></p>
+<p class="maliit">Sa parehong test, mga 40 minutes ang final video.</p>
+<div class="code"><button class="aksyon" type="button" data-kopya="final">Copy</button><pre id="final">OK na ang preview. Gawin mo na ang final video.</pre></div>
+<h3 class="bahagi" id="i-download">Download the final video</h3>
+<ol><li>Hintaying lumabas ang final video sa chat.</li><li>Itapat ang mouse sa video. Lalabas ang <b>Download video</b> sa kanang itaas nito.</li><li><span class="nb">I-click</span> ang <b>Download video</b>.</li><li class="may-dalawa">Dalawa ang video: English at Taglish. <span class="nb">I-download</span> pareho.</li><li>Buksan ang file sa <b>Downloads</b> folder at panoorin nang buo bago <span class="nb">i-post</span>.</li></ol>
+<figure class="shot"><img src="assets/zackd-shot-download.jpg" width="574" height="536" loading="lazy" alt="Final video sa Gemini na may Download video sa kanang itaas"><figcaption>Lumalabas ang <b>Download video</b> sa kanang itaas kapag itinapat mo ang mouse sa video.</figcaption></figure>
+<div class="hilera"><button class="aksyon" data-tapos="h7">Mark as done</button></div></div></section>
+
+<section class="hakbang" id="h8"><h2 class="ulo"><button type="button" data-bukas="h8" aria-expanded="true" aria-controls="l8"><span class="bilog" aria-hidden="true">8</span><span>Post pack</span></button></h2><div class="laman" id="l8">
+<h3 class="bahagi">Ask Gemini</h3>
+<p>Gagawa si Gemini ng title, description, hashtags, at dalawang thumbnail. Sa parehong Task, <span class="nb">i-send</span> ito:</p>
+<div class="code"><button class="aksyon" type="button" data-kopya="post">Copy</button><pre id="post">OK na ang video. Gawin mo na ang post pack.</pre></div>
+<h3 class="bahagi">Download and post</h3>
+<p>Basahin muna ang title, description, at text sa thumbnails. Dapat tugma ang mga ito sa script.</p>
+<p><span class="nb">I-download</span> ang files na ito at <span class="nb">i-post</span>. <span class="nb">I-mention</span> na AI-generated ang video.</p>
+<table id="saan"></table>
+<div class="hilera"><button class="aksyon" data-tapos="h8">Mark as done</button></div></div></section>
+
+<section id="natapos" tabindex="-1" hidden><h2>You did it!</h2></section>
+<section class="teksto ayos" id="gawa"><h2>Share your Short</h2><p><span class="nb">I-post</span> ang link ng Short mo sa comments ng tutorial video. Doon ka rin magtanong kapag may step na ayaw gumana.</p><p class="malapit">Dito lalabas ang link kapag live na ang video.</p></section>
+<section class="teksto ayos" id="isa-pa"><h2>Make another video</h2><p>Naka-install na ang skill, kaya hindi na kailangang ulitin ang Step 1 at 2.</p>
+<ol class="sunod"><li><span class="nb">I-download</span> muna ang files ng una mong video.</li><li>Bumalik sa Step 3 at magbukas ng bagong Task.</li><li>Sa Step 4, <span class="nb">i-paste</span> ang Voice ID mo para pareho ang boses.</li></ol>
+<div class="hilera"><button class="payak" id="ulit">Back to Step 3</button></div></section>
+<section class="teksto ayos" id="mali"><h2>Common errors</h2>
+<div class="mga-mali"><div><h3><i>Error:</i> Couldn't save your skill</h3><p><b class="ok">Fix:</b> <span class="nb">I-check</span> kung buo ang zip na in-upload mo. <span class="nb">I-download</span> ulit ang skill at subukan ulit.</p></div>
+<div><h3><i>Error:</i> Skill name already exists</h3><p><b class="ok">Fix:</b> Tingnan ang <b>Installed</b>. Kapag nandoon na ang skill, puwede ka nang tumuloy.</p></div>
+<div><h3><i>Mistake:</i> Using Chat, not Task</h3><p><b class="ok">Fix:</b> Magbukas ng bagong chat, piliin ang <b>Task</b>, <span class="nb">i-type</span> ang <b>@</b> at piliin ang skill.</p></div></div></section>
+<section class="teksto ayos" id="tools"><h2>More information</h2><p>Hindi kailangang basahin para makagawa ng video. <span class="nb">I-click</span> ang gusto mong malaman.</p><details class="buklat pangkat" id="style"><summary><h3>What is Zack D style?</h3></summary><div><p>Ipinapakita ng Zack D style ang hindi kayang kunan ng camera, gaya ng loob ng mata, baso o makina. Mga 30 seconds, at faceless.</p><p><b>Si Gemini ang gagawa ng script at video.</b> Ikaw ang pipili, <span class="nb">mag-a</span>-approve, at magda-download.</p>
+<p><a href="#samples">Watch the 3 sample videos</a></p></div></details><details class="buklat pangkat" id="ai-voice"><summary><h3>Optional: AI voice</h3><em>4 tools</em></summary><div><p class="maliit">Free ang mga ito, pero basahin muna ang license kung monetized ang video.</p><ul class="mga-tool"><li><div><p><a href="https://crikk.com/text-to-speech/filipino" target="_blank" rel="noopener">Crikk</a></p><p>Walang sign-up. 5,000 characters sa page, sobra na para sa isang Short.</p></div><span class="tanda oo">OK for monetized videos</span></li><li><div><p><a href="https://ondoku3.com/en/" target="_blank" rel="noopener">Ondoku</a></p><p>6 na Filipino voice. 1,000 characters a month, 5,000 kapag may free account. Isulat sa description: "Voice: Ondoku".</p></div><span class="tanda credit">Credit required</span></li><li><div><p><a href="https://elevenlabs.io/" target="_blank" rel="noopener">ElevenLabs</a></p><p>10,000 credits a month, mga 10 minutes. Bawal sa monetized videos ang free plan, at kailangan silang <span class="nb">i-credit</span>.</p></div><span class="tanda bawal">Practice only</span></li><li><div><p><a href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a></p><p>Gumagawa ng voice sa Task. Gumagamit din ito ng free limit mo.</p></div><span class="tanda credit">Check the terms</span></li></ul></div></details><details class="buklat pangkat" id="models"><summary><h3>Optional: 3D models</h3><em>6 tools</em></summary><div><p class="maliit">Free ang mga ito, pero basahin muna ang license kung monetized ang video.</p><p class="maliit">Piliin ang <b>GLB</b> o <b>glTF</b>.</p><ul class="mga-tool"><li><div><p><a href="https://polyhaven.com/models" target="_blank" rel="noopener">Poly Haven</a></p><p>Realistic na gamit, plants at food.</p></div><span class="tanda oo">No credit needed</span></li><li><div><p><a href="https://kenney.nl/" target="_blank" rel="noopener">Kenney</a></p><p>Simple vehicles, roads, food at furniture.</p></div><span class="tanda oo">No credit needed</span></li><li><div><p><a href="https://quaternius.com/" target="_blank" rel="noopener">Quaternius</a></p><p>People, animals, vehicles at buildings. May animated din.</p></div><span class="tanda oo">No credit needed</span></li><li><div><p><a href="https://github.com/nasa/NASA-3D-Resources" target="_blank" rel="noopener">NASA 3D Resources</a></p><p>Rocket, satellite at rover. Banggitin ang NASA, huwag gamitin ang logo.</p></div><span class="tanda oo">No credit needed</span></li><li><div><p><a href="https://3d.nih.gov/" target="_blank" rel="noopener">NIH 3D</a></p><p>Organs at body parts.</p></div><span class="tanda credit">Check the license</span></li><li><div><p><a href="https://poly.pizza/" target="_blank" rel="noopener">Poly Pizza</a></p><p>Maraming simple animals, vehicles at objects.</p></div><span class="tanda credit">Check the license</span></li></ul></div></details><details class="buklat pangkat" id="bgm"><summary><h3>Optional: your own BGM and SFX</h3><em>4 tools</em></summary><div><p>Si Gemini ang gagawa ng BGM at maglalagay ng SFX, kaya wala kang kailangang idagdag. Kung sariling music ang gusto mo, <span class="nb">i-upload</span> ang MP3 sa Task bago mo <span class="nb">i-approve</span> ang script. Kung ayaw mo ng music, <span class="nb">i-send</span> ang <b>Walang BGM</b>.</p><p class="maliit">Free ang mga ito, pero basahin muna ang license kung monetized ang video.</p><p class="maliit">Isang music track lang bawat Short.</p><ul class="mga-tool"><li><div><p><a href="https://studio.youtube.com/" target="_blank" rel="noopener">YouTube Audio Library</a></p><p>Pinaka-safe para sa YouTube. Piliin ang filter na "Attribution not required". Kung ipo-post din sa TikTok o Facebook, tingnan muna kung puwede ang track doon.</p></div><span class="tanda oo">Best for YouTube</span></li><li><div><p><a href="https://pixabay.com/music/" target="_blank" rel="noopener">Pixabay</a></p><p>Music at SFX.</p></div><span class="tanda oo">No credit needed</span></li><li><div><p><a href="https://freesound.org/" target="_blank" rel="noopener">Freesound</a></p><p>Real recorded sounds. May login. Piliin ang <b>CC0</b>.</p></div><span class="tanda credit">Check the license</span></li><li><div><p><a href="https://mixkit.co/" target="_blank" rel="noopener">Mixkit</a></p><p>Music at SFX.</p></div><span class="tanda credit">Check the license</span></li></ul></div></details><details class="buklat pangkat" id="tanong"><summary><h3>Frequently asked questions</h3><em>6 questions</em></summary><div><div class="mga-tanong"><details class="buklat"><summary><span>Free ba talaga?</span></summary><div><p>Oo, free ang skill at ang tools dito. Walang subscription na kailangan. Pero may limit ang paggamit ng Gemini. Ayon sa Google, nagre-refresh ito kada 5 hours hanggang maabot mo ang weekly limit. Mas mataas ang limit kapag naka-subscribe ka.</p></div></details><details class="buklat"><summary><span>Kailangan bang marunong <span class="nb">mag-edit</span> o <span class="nb">mag-3D</span>?</span></summary><div><p>Hindi. Sa computer ni Gemini ginagawa ang video, at kasama na sa skill ang mga gamit sa paggawa ng 3D. Ikaw ang pipili at <span class="nb">mag-a</span>-approve. Hiwalay na download sa Step 6 ang 3D na tao.</p></div></details><details class="buklat"><summary><span>Totoong 3D ba ang lalabas?</span></summary><div><p>Susubukan muna ni Gemini ang totoong 3D. Kapag hindi ito gumana sa computer niya, 2.5D ang gagawin niya: mga picture na gumagalaw at mukhang 3D.</p></div></details><details class="buklat"><summary><span>Puwede ba sa cellphone o Mac?</span></summary><div><p>Sa Gemini website ginagawa ang video, kaya hindi kailangan ng Windows. Sa computer pa lang ito sinusubukan, kaya iyon muna ang gamitin.</p></div></details><details class="buklat"><summary><span>Puwede ba itong <span class="nb">i-post</span> at <span class="nb">i-monetize</span>?</span></summary><div><p>Hindi bawal dahil lang AI-generated, pero walang guarantee. Ayon sa YouTube, dapat original ang content at hindi paulit-ulit o mass-produced. Gumamit ng sariling topic at script, at huwag kopyahin ang videos ni Zack D.</p></div></details><details class="buklat"><summary><span>Kailangan bang sabihin na AI-generated?</span></summary><div><p>Sa YouTube, oo kapag realistic ang video. Kahit halatang 3D ang gawa mo, <span class="nb">i-mention</span> mo pa rin sa post para malinaw.</p></div></details></div><p class="pinagkunan">Last checked: December 14, 2026. Sources: <a href="https://support.google.com/gemini/answer/17094296" target="_blank" rel="noopener">Gemini Skills</a>, <a href="https://support.google.com/gemini/answer/16275805" target="_blank" rel="noopener">Gemini limits</a> (December 17), <a href="https://crikk.com/terms" target="_blank" rel="noopener">Crikk terms</a>, <a href="https://support.google.com/youtube/answer/1311392?hl=en" target="_blank" rel="noopener">YouTube monetization</a>, <a href="https://support.google.com/youtube/answer/14328491?hl=en" target="_blank" rel="noopener">YouTube AI rules</a>.</p></div></details></section>
+</div>
+<aside class="gilid"><div class="tv malapit-na" id="video"><img src="assets/zackd-tv-pansamantala.jpg" alt="" width="960" height="540"><p>Coming soon sa YouTube</p></div><nav class="mga-step" aria-label="Steps"><ol></ol></nav><div class="sundan"><img src="assets/klikturo-icon.svg" alt=""><div><p><b>Klikturo</b>Free AI tutorials sa Taglish</p></div><a class="sub" href="https://www.youtube.com/@klikturo?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></div></aside></div>
+<section class="dulo"><div class="loob"><h2>More free AI tutorials are coming.</h2></div></section></main>
+<footer class="paa"><div class="loob"><a class="pindot pataas" href="#">Back to top</a><p>Galing kay Zack D. Films ang style na pinag-aralan dito. Hindi kami connected, at walang kinuhang footage, character o script mula sa kanya.</p><p>Skill: gawa ng Klikturo. Kasama ang three.js (MIT). Ang hiwalay na 3D na tao ay galing sa Microsoft Rocketbox (MIT).</p><p class="mga-link"><a href="https://github.com/klikturo" target="_blank" rel="noopener">Klikturo on GitHub</a></p></div></footer>
+<script>const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+async function kopya(t){try{await navigator.clipboard.writeText(t);return true}catch{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();const ok=document.execCommand('copy');a.remove();return ok}}
+$$('[data-kopya]').forEach(b=>{const dati=b.textContent;let o;b.onclick=async()=>{const e=$('#'+b.dataset.kopya),ok=await kopya((e.dataset.una?e.dataset.una+'\n':'')+e.textContent);b.textContent=ok?'✓ Copied':'Hindi na-copy, i-select ang text';b.classList.toggle('ok',ok);clearTimeout(o);o=setTimeout(()=>{b.textContent=dati;b.classList.remove('ok')},2500)}});
+const pd=$('#padala');if(pd)pd.onclick=async()=>{const url=pd.dataset.link||location.href.split('#')[0],dati='Send link';if(navigator.share){try{await navigator.share({title:document.title,url});return}catch(e){if(e.name==='AbortError')return}}pd.textContent=await kopya(url)?'✓ Link copied':'Hindi na-copy';setTimeout(()=>pd.textContent=dati,2500)};
+const f=$('#pili'),sara=document.body;
+const huli={},marka=(id,t,kulay,laman=1)=>{const b=document.createElement('mark');b.textContent=t;b.style.setProperty('--kulay',kulay);if(!laman)b.className='wala';if(id in huli&&huli[id]!==t&&!['text','number'].includes(document.activeElement.type))b.classList.add('bago');huli[id]=t;return b};
+if(f){const T=$('#topic');let sample='';const linis=e=>e.value.replace(/\s+/g,' ').trim(),
+W={dalawa:['English (YouTube) and Taglish (Facebook, TikTok, Instagram)'],taglish:['Taglish'],english:['English']},
+V={gemini:['Gemini','Gemini'],ako:['Your own voice','My own voice (I will upload it)']};
+const VID=$('#vid'),I=$('#ideya'),maypili=()=>f.elements.tinig.value==='gemini'&&!linis(VID);
+const D=$('#haba'),tagal=()=>{const v=f.elements.haba.value;return v==='other'?(D.value&&D.checkValidity()?+D.value:0):+v},
+haba=()=>{const n=tagal();return !n?'...':`${n} seconds`};
+const pili=()=>{const n=I.elements.ideya.value,niche=!$('.may-ideas').hidden,iba=niche&&n==='iba',mv=maypili()&&!iba;$('fieldset.may-voices').hidden=!mv;
+$('#sagot-ideya').replaceChildren(...(iba?[marka('ideya','Bigyan mo ako ng 10 pang video ideas.','#f7c548')]:[...(niche?['Idea: ',marka('ideya',n||'...','#f7c548',n)]:[]),...(mv?[(niche?'\n':'')+'Voice: ',marka('boses',I.elements.boses.value||'...','#f7c548',I.elements.boses.value)]:[])]))};
+const paksa=()=>sample||linis(T),g=()=>{const w=f.elements.wika.value,n=tagal();$('#kahon-haba').hidden=f.elements.haba.value!=='other';$('#paalala').hidden=f.elements.haba.value!=='other'&&n<=30;$('#paalala-haba').textContent=n>180?'Hanggang 3 minutes lang din ang YouTube Shorts.':'';const kb=$$('[data-niche]').find(b=>b.dataset.niche===sample),kulay=kb?kb.closest('.grupo').style.getPropertyValue('--kulay'):'#f7c548';$('#utos').replaceChildren(sample||!linis(T)?'Niche: ':'Topic: ',marka('topic',paksa()||'...',kulay,paksa()),'\nDuration: ',marka('haba',haba(),'#f7c548',n),'\nLanguage: ',marka('wika',W[w][0],'#f7c548'),'\nVoice: ',marka('tinig',V[f.elements.tinig.value][1],'#f7c548'),...(f.elements.tinig.value==='gemini'&&linis(VID)?['\nVoice ID: ',marka('vid',linis(VID),'#f7c548')]:[]));
+const niche=!!sample||!linis(T),mv=maypili();$('#kahon-vid').hidden=f.elements.tinig.value!=='gemini';
+$('#utos').dataset.una='Gamitin ang skill na klikturo-zack-d-style. Gawan mo ako ng 3D Short. Ibigay muna ang '+(niche?'10 video ideas'+(mv?' at ang mga voice':'')+' para makapili ako.':mv?'mga voice para makapili ako.':'voiceover script para ma-approve ko o mabago.');
+$('#tama-4').textContent=niche?'10 video ideas'+(mv?' at 4 voice samples':'')+' ang sagot ni Gemini, at wala pang script.':mv?'4 voice samples ang sagot ni Gemini, at wala pang script.':'voiceover script at table ng sources ang sagot ni Gemini, at wala pang video.';
+$$('.may-ideas').forEach(x=>x.hidden=!niche);$$('.may-voices').forEach(x=>x.hidden=!mv);I.hidden=!niche&&!mv;$('#walang-pili').hidden=niche||mv;pili();$('#pili .resulta').style.setProperty('--una',kulay);const hilera=(p,e)=>`<tr><td>${p}</td><td>Final video<br>2 thumbnails<br>post-pack${e?'-en':''}.txt</td></tr>`,FB='Facebook, TikTok, Instagram';$('#saan').innerHTML=w==='dalawa'?hilera('YouTube (English)',1)+hilera(FB+' (Taglish)',0):hilera(w==='english'?'YouTube (English)':FB+' (Taglish)',0);sara.dataset.wika=w;
+$$('[data-niche]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.niche===sample));$('#kahon-topic').classList.toggle('pinili',!sample&&!!linis(T));try{localStorage.zackdNiche=JSON.stringify([sample,T.value,w,f.elements.haba.value,D.value,f.elements.tinig.value,VID.value])}catch{}};
+try{const p=JSON.parse(localStorage.zackdNiche||'0');if(p&&W[p[2]]){sample=$$('[data-niche]').some(b=>b.dataset.niche===p[0])?p[0]:'';T.value=p[1];f.elements.wika.value=p[2];if(p[3]){f.elements.haba.value=p[3];D.value=p[4]}if(p[5])f.elements.tinig.value=p[5]==='gemini'?'gemini':'ako';VID.value=p[6]||''}}catch{}
+const kulang=(e,k,m)=>{const b=k.closest('.iba');e.stopImmediatePropagation();b.classList.add('kulang');b.querySelector('small').textContent=m;b.scrollIntoView({block:'center'});k.focus({preventScroll:true})},ayosin=k=>{const b=k.closest('.iba');b.classList.remove('kulang');b.querySelector('small').textContent=''};
+f.oninput=e=>{ayosin(D);if(e.target===T){sample='';ayosin(T)}g()};T.onfocus=()=>{if(linis(T)){sample='';g()}};f.onsubmit=e=>e.preventDefault();
+$$('.hal').forEach(b=>b.onclick=()=>{const p=b.nextElementSibling;p.hidden=!p.hidden;b.setAttribute('aria-expanded',!p.hidden)});
+$$('[data-niche]').forEach(b=>b.onclick=()=>{sample=b.dataset.niche;ayosin(T);g()});
+$('[data-kopya=utos]').addEventListener('click',e=>{if(!paksa())kulang(e,T,'Pumili muna ng niche sa itaas, o i-type dito ang topic mo.');else if(!tagal())kulang(e,D,'I-type ang bilang ng seconds, 15 hanggang 600.')},true);g();
+I.oninput=()=>{$$('#ideya .iba').forEach(b=>{b.classList.remove('kulang');b.querySelector('small').textContent=''});pili()};I.onsubmit=e=>e.preventDefault();
+$('[data-kopya=sagot-ideya]').addEventListener('click',e=>{const n=I.elements.ideya.value;if(!$('.may-ideas').hidden&&!n)kulang(e,$('#kahon-ideya'),'Pumili muna ng number.');else if(!$('fieldset.may-voices').hidden&&!I.elements.boses.value)kulang(e,$('#kahon-boses'),'Pumili muna ng voice.')},true);
+$('#ulit').addEventListener('click',()=>{sample='';T.value='';I.reset();S.reset();g();sagot()});
+const S=$('#iskrip'),Y=$('#bago'),sagot=()=>{const s=f.elements.tinig.value,b=S.elements.ayos.value==='bago';
+$$('.kay-gemini').forEach(x=>x.hidden=s!=='gemini');$('#voice-ako').hidden=s==='gemini';$('#kahon-bago').hidden=!b;const tao=b?'':S.elements.tao.value,L=$('#tao-link');$('#may-tao').hidden=b;$('#kahon-tao').hidden=!tao;if(tao){L.href=L.href.replace(/klikturo-\w+\.zip/,`klikturo-${tao}.zip`);$('#tao-laki').textContent=L.dataset[tao];$('#tao-pangalan').textContent='3D model: '+(tao==='babae'?'Babae':'Lalaki')}
+$('#sagot-bago').replaceChildren(...(b?['May babaguhin sa voiceover script: ',marka('bago',linis(Y)||'...','#f7c548',linis(Y)),'\nIpakita ulit ang buong voiceover script para ma-approve ko.']:[marka('bago',tao?'OK na ang script.':'OK na ang voiceover script.','#f7c548'),...(tao?[' Naka-attach ang ',marka('tao',`klikturo-${tao}.zip`,'#f7c548'),` (Microsoft Rocketbox, MIT). Ilagay ang ${tao} sa simula at sa dulo, kita ang mukha.`]:[' Walang tao.']),s==='gemini'?(tao?' Ituloy mo hanggang preview.':'\nGawin mo na ang voice at video.'):'\nIa-upload ko rito ang voice. Hintayin mo muna bago gawin ang video.']))};
+$$('[data-lagay]').forEach(b=>b.onclick=()=>{Y.value=b.dataset.lagay;ayosin(Y);sagot();Y.focus()});
+S.oninput=()=>{ayosin(Y);sagot()};S.onsubmit=e=>e.preventDefault();$('[data-kopya=sagot-bago]').addEventListener('click',e=>{if(S.elements.ayos.value==='bago'&&!linis(Y))kulang(e,Y,'I-type muna kung ano ang babaguhin.')},true);
+f.addEventListener('input',sagot);sagot()}
+const H=$$('.hakbang').map(x=>x.id);
+if(H.length){let t=new Set,ginawa=new Set;try{t=new Set(JSON.parse(localStorage.zackdSteps||'[]').filter(x=>H.includes(x)))}catch{}
+const una=()=>H.find(h=>!t.has(h));let sarado=new Set;sara.classList.add('may-js');
+const L=$('.mga-step ol');L.replaceChildren(...H.map(h=>{const li=document.createElement('li'),b=document.createElement('button'),n=document.createElement('i'),s=document.createElement('span');b.type='button';s.textContent=$('#'+h+' .ulo>*>span:last-child').textContent;b.append(n,s);b.onclick=()=>punta(h);li.append(b);return li}));
+const ipakita=()=>{sarado.delete('h1'); // laging bukas ang Step 1, naroon ang Download
+H.forEach((x,i)=>{const on=!sarado.has(x),ok=t.has(x),li=L.children[i];$('#'+x).classList.toggle('bukas',on);$('#'+x+' .ulo button')?.setAttribute('aria-expanded',on);li.classList.toggle('ok-na',ok);li.querySelector('i').textContent=ok?'✓':i+1});ginto();nasaan()},
+nasaan=()=>{const h=H.filter(x=>$('#'+x).getBoundingClientRect().top<innerHeight*.35).pop()||H[0];H.forEach((x,i)=>{const on=x===h;L.children[i].classList.toggle('dito',on);L.children[i].firstChild.toggleAttribute('aria-current',on)})},
+punta=h=>{sarado.delete(h);ipakita();$('#'+h).scrollIntoView();$('#'+h+' .ulo>*').focus({preventScroll:true})};
+$$('[data-bukas]').forEach(b=>b.onclick=()=>{const h=b.dataset.bukas;if(!sarado.delete(h))sarado.add(h);ipakita()});
+let hintay=0;addEventListener('scroll',()=>{if(!hintay)hintay=requestAnimationFrame(()=>{hintay=0;nasaan()})},{passive:true});
+const ginto=()=>H.forEach(h=>{const a=$$('#'+h+' .aksyon');a.forEach(b=>b.classList.remove('susunod'));const n=h===una()&&a.find(b=>!ginawa.has(b)&&b.offsetParent);n&&n.classList.add('susunod')});
+const ayos=()=>{H.forEach((h,i)=>{const ok=t.has(h);$('#'+h).classList.toggle('ayos-na',ok);$('#'+h+' .bilog').textContent=ok?'✓':i+1;$('[data-tapos='+h+']').textContent=ok?'Undo':'Mark as done'});
+const n=H.length;$('#bilang').textContent=t.size+' of '+n+' done';$('.guhitan').setAttribute('aria-valuenow',t.size);$('.guhitan i').style.width=t.size/n*100+'%';$('#natapos').hidden=t.size<n;sara.classList.toggle('tapos-lahat',t.size===n);ipakita();try{localStorage.zackdSteps=JSON.stringify([...t])}catch{}};
+$$('.aksyon').forEach(b=>b.addEventListener('click',()=>{ginawa.add(b);ginto()}));$$('.pili').forEach(x=>x.addEventListener('input',ginto));
+$$('[data-tapos]').forEach(b=>b.onclick=()=>{const h=b.dataset.tapos;if(t.delete(h)){sarado.delete(h);ayos();return}t.add(h);sarado.add(h);ayos();const n=H.slice(H.indexOf(h)).concat(H).find(x=>!t.has(x));if(n)punta(n);else{$('#natapos').scrollIntoView({block:'center'});$('#natapos').focus({preventScroll:true})}});
+$('#ulit').onclick=()=>{t=new Set(['h1','h2']);sarado=new Set(t);ginawa.clear();ayos();punta('h3')};
+$$('[data-oras]').forEach(b=>b.onclick=()=>{const f=$('.tv iframe');if(f)f.src=f.dataset.src+'?autoplay=1&start='+b.dataset.oras;$('#video').scrollIntoView({block:'center'})});
+sarado=new Set(t);ayos()}
+$$('a[href^="#"]').forEach(x=>x.addEventListener('click',()=>{const d=document.getElementById(x.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true}));
+/* Bilog na cursor: mouse lang, walang epekto sa cellphone o kapag naka-reduce motion */
+if(matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
+const gawa=c=>{const d=document.createElement('div');d.className=c;d.setAttribute('aria-hidden','true');document.body.append(d);return d},tuldok=gawa('c-tuldok'),bilog=gawa('c-bilog'),R=document.documentElement;
+let x=0,y=0,bx=0,by=0,laki=1,gusto=1,takbo=0,huli=0,una=true;
+const itago=v=>R.classList.toggle('c-tago',v),kilos=n=>{const k=1-Math.exp(-Math.min(50,n-huli||16)/55);huli=n;bx+=(x-bx)*k;by+=(y-by)*k;laki+=(gusto-laki)*k;bilog.style.transform=`translate3d(${bx}px,${by}px,0) translate(-50%,-50%) scale(${laki})`;takbo=Math.abs(x-bx)+Math.abs(y-by)+Math.abs(gusto-laki)*40>.2?requestAnimationFrame(kilos):0},gising=()=>{if(!takbo){huli=performance.now();takbo=requestAnimationFrame(kilos)}};
+const ano=t=>{if(!t||!t.closest)return;const sulat=t.closest('iframe,video'),pindot=t.closest('a,button,summary,label');itago(!!sulat&&!pindot);gusto=pindot?1.45:1;bilog.classList.toggle('sa-pindot',!!pindot);tuldok.classList.toggle('itim',!!t.closest('.susunod,.dulo'))};
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;x=e.clientX;y=e.clientY;if(una){una=false;bx=x;by=y;R.classList.add('may-cursor')}tuldok.style.transform=`translate3d(${x}px,${y}px,0) translate(-50%,-50%)`;ano(e.target);gising()},{passive:true});
+addEventListener('scroll',()=>{if(!una){ano(document.elementFromPoint(x,y));gising()}},{passive:true});
+addEventListener('pointerdown',()=>{gusto*=.8;gising()});addEventListener('pointerup',e=>{ano(e.target);gising()});
+R.addEventListener('mouseleave',()=>itago(true))}
+{const v=$('.eksena video'),b=$('#hinto'),taas=$('.taas');let ayaw=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const sulat=()=>{b.setAttribute('aria-label',ayaw?'Play':'Pause');b.classList.toggle('nakahinto',ayaw)};
+new IntersectionObserver(([e])=>{if(e.isIntersecting&&!ayaw)v.play().catch(()=>{});else v.pause()}).observe(v);
+b.onclick=()=>{ayaw=!ayaw;sulat();ayaw?v.pause():v.play().catch(()=>{})};sulat();
+const linaw=()=>taas.classList.toggle('malinaw',scrollY<40);addEventListener('scroll',linaw,{passive:true});linaw();}
+/* Tatlong sample video: bubukas nang malaki, humihinto kapag isinara */
+{const d=$('#sine');if(d){const v=d.querySelector('video'),c=d.querySelector('canvas'),g=c.getContext('2d');
+const salamin=(s,w)=>{if(!w)return;g.setTransform(1,0,0,-1,0,43);g.drawImage(s,0,0,w,w*.034,0,0,720,43)},ulit=()=>{if(!d.open)return;salamin(v,v.videoWidth);requestAnimationFrame(ulit)};
+$$('.gawa').forEach(b=>b.onclick=()=>{d.querySelector('p').textContent=b.dataset.pamagat;const i=b.querySelector('img'),p=new Image;p.onload=()=>{if(v.readyState<2)salamin(p,p.width)};p.src=v.poster=i.dataset.poster;v.src=b.dataset.video;d.showModal();ulit();v.play().catch(()=>{})});
+d.querySelector('button').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};
+d.addEventListener('close',()=>{if(!d.open)v.pause()})}}
+</script></body></html>
